@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:56:23.333732+00:00",
+  "updated_at": "2026-11-30T00:24:18.443107+00:00",
   "channels": {
     "stable": {
       "build_number": 681709,
@@ -3539,7 +3539,7 @@
         1767421
       ],
       "client_build_number": 681709,
-      "scraped_at": "2026-11-29T17:56:23.333732+00:00"
+      "scraped_at": "2026-11-30T00:24:18.443107+00:00"
     },
     "ptb": {
       "build_number": 681709,
@@ -7079,14 +7079,14 @@
         1767421
       ],
       "client_build_number": 681709,
-      "scraped_at": "2026-11-29T17:56:23.333732+00:00"
+      "scraped_at": "2026-11-30T00:24:18.443107+00:00"
     },
     "canary": {
-      "build_number": 681873,
-      "version_hash": "d898cd04b14860fb5686097d93828c8166e74b84",
-      "build_id": "d898cd04b14860fb5686097d93828c8166e74b84",
-      "built_at": "1795947311655",
-      "last_modified": "Sun, 29 Nov 2026 10:18:22 GMT",
+      "build_number": 681896,
+      "version_hash": "2b48f3fd53e04fdfec8b6a1e734179e510bcd4f2",
+      "build_id": "2b48f3fd53e04fdfec8b6a1e734179e510bcd4f2",
+      "built_at": "1795990937789",
+      "last_modified": "Sun, 29 Nov 2026 22:25:20 GMT",
       "release_channel": "canary",
       "api_version": 9,
       "gateway_endpoint": "wss://gateway.discord.gg",
@@ -7104,7 +7104,7 @@
       "assets": [
         {
           "name": "web",
-          "hash": "634d6b332502136b",
+          "hash": "f00b7a1acc5bcc24",
           "ext": "js"
         },
         {
@@ -8859,7 +8859,7 @@
         },
         {
           "name": "sentry",
-          "hash": "551a1ce4bb96a959",
+          "hash": "4bd53cba92bb25db",
           "ext": "js"
         },
         {
@@ -8874,7 +8874,7 @@
         },
         {
           "name": "fast-connect",
-          "hash": "44b4052f4ee69dfc",
+          "hash": "92d29c6c60e2b8f8",
           "ext": "js"
         },
         {
@@ -8924,7 +8924,7 @@
         },
         {
           "name": "libdiscore-wasm-fetch",
-          "hash": "6a4a0a508c0c81fd",
+          "hash": "e8f1f513f1875501",
           "ext": "js"
         },
         {
@@ -10618,8 +10618,8 @@
       "capability_values": [
         1767421
       ],
-      "client_build_number": 681873,
-      "scraped_at": "2026-11-29T17:56:23.333732+00:00"
+      "client_build_number": 681896,
+      "scraped_at": "2026-11-30T00:24:18.443107+00:00"
     }
   }
 }
