@@ -320,5 +320,33 @@
     "release_channel": "canary",
     "built_at": "1796079205850",
     "first_seen": "2026-11-30T23:27:50.461147+00:00"
+  },
+  {
+    "channel": "ptb",
+    "build_number": 683143,
+    "version_hash": "cd4d9648a513e59b313eac27085a276af53fd5b0",
+    "build_id": "cd4d9648a513e59b313eac27085a276af53fd5b0",
+    "capabilities": 1767421,
+    "capability_values": [
+      1767421
+    ],
+    "client_build_number": 683143,
+    "release_channel": "ptb",
+    "built_at": "1796141174199",
+    "first_seen": "2026-12-01T16:13:10.810741+00:00"
+  },
+  {
+    "channel": "canary",
+    "build_number": 683141,
+    "version_hash": "2bff1d4e0ac55173372f69484ccb5ac65c11a814",
+    "build_id": "2bff1d4e0ac55173372f69484ccb5ac65c11a814",
+    "capabilities": 1767421,
+    "capability_values": [
+      1767421
+    ],
+    "client_build_number": 683141,
+    "release_channel": "canary",
+    "built_at": "1796140654959",
+    "first_seen": "2026-12-01T16:13:10.810741+00:00"
   }
 ]
