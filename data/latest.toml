@@ -1,13 +1,13 @@
-updated_at = "2026-12-02T13:55:56.656862+00:00"
+updated_at = "2026-12-03T16:39:58.650304+00:00"
 
 [channels]
 
 [channels.stable]
-build_number = 683143
-version_hash = "cd4d9648a513e59b313eac27085a276af53fd5b0"
-build_id = "cd4d9648a513e59b313eac27085a276af53fd5b0"
-built_at = "1796141174199"
-last_modified = "Tue, 01 Dec 2026 16:09:35 GMT"
+build_number = 685495
+version_hash = "3c860ba3651ce40f4b1613f45f42e387bfaf7889"
+build_id = "3c860ba3651ce40f4b1613f45f42e387bfaf7889"
+built_at = "1796285950288"
+last_modified = "Thu, 03 Dec 2026 08:22:53 GMT"
 release_channel = "stable"
 api_version = 9
 gateway_endpoint = "wss://gateway.discord.gg"
@@ -29,17 +29,17 @@ adyen_key = "live_E3OQ33V6GVGTXOVQZEAFQJ6DJIDVG6SY"
 braintree_key = "production_ktzp8hfp_49pp2rp4phym7387"
 capabilities = 1767421
 capability_values = [1767421]
-client_build_number = 683143
-scraped_at = "2026-12-02T13:55:56.656862+00:00"
+client_build_number = 685495
+scraped_at = "2026-12-03T16:39:58.650304+00:00"
 
 [[channels.stable.assets]]
 name = "web"
-hash = "018c10d297798444"
+hash = "4b08593fb9e97a11"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "824723"
-hash = "83f506e0ae941eff"
+name = "522528"
+hash = "6bf836ed1d927b2c"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -68,8 +68,8 @@ hash = "e4fb77326582e6b7"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "760476"
-hash = "4f1b158aae2c537f"
+name = "304575"
+hash = "178d377c4209053b"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -88,8 +88,8 @@ hash = "7b37b52fd82c8370"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "603604"
-hash = "fbcc5dd35ecb3d6a"
+name = "677603"
+hash = "6860ac970d95de3c"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -109,7 +109,7 @@ ext = "js"
 
 [[channels.stable.assets]]
 name = "187398"
-hash = "e745b22c0e2a3ce3"
+hash = "8bee3a65a4e149c9"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -243,8 +243,8 @@ hash = "e738d2e8c7d5a2c6"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "760662"
-hash = "129fcb17759b8f2c"
+name = "821283"
+hash = "9e06cfc4f87744b1"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -318,8 +318,8 @@ hash = "b05bdea445963333"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "521332"
-hash = "ffe754e3531494d6"
+name = "474750"
+hash = "16475b6aa3859ac5"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -513,13 +513,13 @@ hash = "b0a2b3055e1ebe9a"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "535308"
-hash = "8a0336e66db43d16"
+name = "706714"
+hash = "e518d888fd175d32"
 ext = "js"
 
 [[channels.stable.assets]]
 name = "82171"
-hash = "e48a8d1f7588d676"
+hash = "d2c709776a54f075"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -813,13 +813,28 @@ hash = "673f66050cb454df"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "997027"
-hash = "e2a9de03290003cb"
+name = "658710"
+hash = "9e27d9108f6c4253"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "641962"
-hash = "ae1a3c3f23bfa0f7"
+name = "423962"
+hash = "e11c19b03e8a5fce"
+ext = "js"
+
+[[channels.stable.assets]]
+name = "325619"
+hash = "30debf447a21814b"
+ext = "js"
+
+[[channels.stable.assets]]
+name = "688911"
+hash = "853e3804f4e51e75"
+ext = "js"
+
+[[channels.stable.assets]]
+name = "192985"
+hash = "91b9698420760b06"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -854,7 +869,7 @@ ext = "js"
 
 [[channels.stable.assets]]
 name = "916885"
-hash = "da7e8961fc9da5f8"
+hash = "2e3ec82008129b6d"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -913,8 +928,8 @@ hash = "d1d42b5c0a079958"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "334168"
-hash = "37d041c20ab60868"
+name = "547859"
+hash = "d766f73faf2da3cb"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -1043,8 +1058,8 @@ hash = "806e5e661413965d"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "256257"
-hash = "5f64dc7bef9ba4b6"
+name = "460915"
+hash = "63347aafb2ab4037"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -1059,7 +1074,7 @@ ext = "js"
 
 [[channels.stable.assets]]
 name = "212298"
-hash = "ad76762e962de86a"
+hash = "3846f25ebbcd2c93"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -1088,11 +1103,6 @@ hash = "7a96ed0da9aa13e5"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "728925"
-hash = "2a954a23e552fb0d"
-ext = "js"
-
-[[channels.stable.assets]]
 name = "586984"
 hash = "cd1c8f37a8a56294"
 ext = "js"
@@ -1118,8 +1128,8 @@ hash = "0c7cb90aa2547bcf"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "291103"
-hash = "5c95e7c5054090fc"
+name = "616287"
+hash = "e5d5af3d1647fa6b"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -1138,8 +1148,8 @@ hash = "ff76e86da47e6065"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "398384"
-hash = "a302e6e82ec01949"
+name = "251400"
+hash = "ebb20281f06bd6d2"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -1149,12 +1159,17 @@ ext = "js"
 
 [[channels.stable.assets]]
 name = "306695"
-hash = "047f4003d08371e7"
+hash = "6cac271e7da05092"
 ext = "js"
 
 [[channels.stable.assets]]
 name = "970760"
 hash = "3f036515d3202f90"
+ext = "js"
+
+[[channels.stable.assets]]
+name = "728925"
+hash = "2a954a23e552fb0d"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -1218,11 +1233,6 @@ hash = "c1544470877afd97"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "447272"
-hash = "117b41a0efa7cb27"
-ext = "js"
-
-[[channels.stable.assets]]
 name = "691747"
 hash = "4585e9b7d4b0a5aa"
 ext = "js"
@@ -1230,6 +1240,21 @@ ext = "js"
 [[channels.stable.assets]]
 name = "891089"
 hash = "fcfad057f3b66a86"
+ext = "js"
+
+[[channels.stable.assets]]
+name = "417867"
+hash = "4f672a8ecb2dcf8b"
+ext = "js"
+
+[[channels.stable.assets]]
+name = "56886"
+hash = "bf93daf25e874a61"
+ext = "js"
+
+[[channels.stable.assets]]
+name = "275363"
+hash = "dcdc16fc3b3023b5"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -1368,6 +1393,11 @@ hash = "3e96cd9aa91a1858"
 ext = "js"
 
 [[channels.stable.assets]]
+name = "307318"
+hash = "dd36d5446fe4179e"
+ext = "js"
+
+[[channels.stable.assets]]
 name = "629972"
 hash = "1017b0772d0ee80c"
 ext = "js"
@@ -1398,8 +1428,8 @@ hash = "d5047596e736ba7d"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "206988"
-hash = "aca984cad957bb3f"
+name = "109383"
+hash = "15a0c60c26602440"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -1498,28 +1528,18 @@ hash = "0f3f547366b110cc"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "839772"
-hash = "04fd025a37617b99"
+name = "924526"
+hash = "cb27dab27715fc08"
 ext = "js"
 
 [[channels.stable.assets]]
 name = "520689"
-hash = "d8fd7bb4ca6288c4"
+hash = "fd39b661a016220b"
 ext = "js"
 
 [[channels.stable.assets]]
-name = "417867"
-hash = "4f672a8ecb2dcf8b"
-ext = "js"
-
-[[channels.stable.assets]]
-name = "56886"
-hash = "bf93daf25e874a61"
-ext = "js"
-
-[[channels.stable.assets]]
-name = "686889"
-hash = "77ceb8368182ed71"
+name = "517450"
+hash = "5d0ae3908200d65a"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -1594,7 +1614,7 @@ ext = "js"
 
 [[channels.stable.assets]]
 name = "607986"
-hash = "7a19cb6d95dc8d44"
+hash = "21d00e07ea638e3d"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -1644,7 +1664,7 @@ ext = "js"
 
 [[channels.stable.assets]]
 name = "206303"
-hash = "84677f33e6f1346d"
+hash = "fd2dd61a1547b38d"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -1794,7 +1814,7 @@ ext = "js"
 
 [[channels.stable.assets]]
 name = "sentry"
-hash = "700cd8fd17800cda"
+hash = "e75d4afaab15d5d3"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -1809,7 +1829,7 @@ ext = "js"
 
 [[channels.stable.assets]]
 name = "fast-connect"
-hash = "d8f06ae381323fe2"
+hash = "d5277c98fa05200f"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -1859,7 +1879,7 @@ ext = "js"
 
 [[channels.stable.assets]]
 name = "libdiscore-wasm-fetch"
-hash = "e8f1f513f1875501"
+hash = "a570c3d70443b630"
 ext = "js"
 
 [[channels.stable.assets]]
@@ -2019,7 +2039,7 @@ ext = "css"
 
 [[channels.stable.assets]]
 name = "206303"
-hash = "2aa10bee583a8b70"
+hash = "4f0dbce56e12e18e"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2069,7 +2089,7 @@ ext = "css"
 
 [[channels.stable.assets]]
 name = "607986"
-hash = "b1264fa7d047c72b"
+hash = "d076ccecd014184c"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2143,18 +2163,8 @@ hash = "68d4ec64606cf9df"
 ext = "css"
 
 [[channels.stable.assets]]
-name = "686889"
-hash = "a2866853b75b80d4"
-ext = "css"
-
-[[channels.stable.assets]]
-name = "56886"
-hash = "146f1dafeddf48e0"
-ext = "css"
-
-[[channels.stable.assets]]
-name = "417867"
-hash = "e142debc161845b6"
+name = "517450"
+hash = "25aace6055ec5fa0"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2163,8 +2173,8 @@ hash = "f21ef37de6a9ac38"
 ext = "css"
 
 [[channels.stable.assets]]
-name = "839772"
-hash = "7bb14808391bb1e8"
+name = "924526"
+hash = "958e8ebc3190cd78"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2263,8 +2273,8 @@ hash = "78c8f1eaaeb8cad8"
 ext = "css"
 
 [[channels.stable.assets]]
-name = "206988"
-hash = "8688fb2ad67d7e98"
+name = "109383"
+hash = "a76127ab14102875"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2295,6 +2305,11 @@ ext = "css"
 [[channels.stable.assets]]
 name = "629972"
 hash = "9b3d9dd156bbb28b"
+ext = "css"
+
+[[channels.stable.assets]]
+name = "307318"
+hash = "f345a301b3b05e92"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2433,6 +2448,21 @@ hash = "6f0697f951c4cc2a"
 ext = "css"
 
 [[channels.stable.assets]]
+name = "275363"
+hash = "350441ce603b2f02"
+ext = "css"
+
+[[channels.stable.assets]]
+name = "56886"
+hash = "146f1dafeddf48e0"
+ext = "css"
+
+[[channels.stable.assets]]
+name = "417867"
+hash = "e142debc161845b6"
+ext = "css"
+
+[[channels.stable.assets]]
 name = "891089"
 hash = "d5fcab1effc32330"
 ext = "css"
@@ -2440,11 +2470,6 @@ ext = "css"
 [[channels.stable.assets]]
 name = "691747"
 hash = "8dce0f1e2747fc0b"
-ext = "css"
-
-[[channels.stable.assets]]
-name = "447272"
-hash = "36c2d0036b5c3a53"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2508,13 +2533,18 @@ hash = "6320f541b5ca39cc"
 ext = "css"
 
 [[channels.stable.assets]]
+name = "728925"
+hash = "7e2bb38c03bfaf4d"
+ext = "css"
+
+[[channels.stable.assets]]
 name = "970760"
 hash = "f4a69dffd843e56f"
 ext = "css"
 
 [[channels.stable.assets]]
 name = "306695"
-hash = "dc3d021230bec303"
+hash = "f76e8b6625101fec"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2523,8 +2553,8 @@ hash = "c6a9beab4ec4bb8a"
 ext = "css"
 
 [[channels.stable.assets]]
-name = "398384"
-hash = "3d12658413d943f8"
+name = "251400"
+hash = "f8626c6d53dcc48a"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2543,8 +2573,8 @@ hash = "758da9dd88749fce"
 ext = "css"
 
 [[channels.stable.assets]]
-name = "291103"
-hash = "ce62008e1f50c985"
+name = "616287"
+hash = "c63ed64582356f56"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2564,17 +2594,12 @@ ext = "css"
 
 [[channels.stable.assets]]
 name = "875762"
-hash = "58ffb07e949b499d"
+hash = "f27d37c0dece664f"
 ext = "css"
 
 [[channels.stable.assets]]
 name = "586984"
 hash = "81c25a67b25badb6"
-ext = "css"
-
-[[channels.stable.assets]]
-name = "728925"
-hash = "7e2bb38c03bfaf4d"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2604,12 +2629,12 @@ ext = "css"
 
 [[channels.stable.assets]]
 name = "212298"
-hash = "bb00bd41916117f6"
+hash = "60270336de3b80d6"
 ext = "css"
 
 [[channels.stable.assets]]
 name = "253781"
-hash = "63b02f3f5d17fef5"
+hash = "097fd9feed0c479a"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2618,8 +2643,8 @@ hash = "1874fb507666d71f"
 ext = "css"
 
 [[channels.stable.assets]]
-name = "256257"
-hash = "4c4c27aa7f397358"
+name = "460915"
+hash = "d0024b3a09eec96a"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2634,7 +2659,7 @@ ext = "css"
 
 [[channels.stable.assets]]
 name = "747400"
-hash = "a324fc3e25f09906"
+hash = "dec1d05407afafd1"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2649,7 +2674,7 @@ ext = "css"
 
 [[channels.stable.assets]]
 name = "74853"
-hash = "195c881b72917031"
+hash = "cc600d11c763690c"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2748,8 +2773,8 @@ hash = "7a85f1bc32047727"
 ext = "css"
 
 [[channels.stable.assets]]
-name = "334168"
-hash = "205077649b660b88"
+name = "547859"
+hash = "568c374ad960afd4"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2809,7 +2834,7 @@ ext = "css"
 
 [[channels.stable.assets]]
 name = "916885"
-hash = "741ec7d59b9f1c90"
+hash = "4259f6fe33ff6102"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2843,13 +2868,28 @@ hash = "1f97e6c985f66109"
 ext = "css"
 
 [[channels.stable.assets]]
-name = "641962"
-hash = "e173c580ff10b19f"
+name = "192985"
+hash = "70ca0efbb6149cab"
 ext = "css"
 
 [[channels.stable.assets]]
-name = "997027"
-hash = "c7c330231c6ad8b0"
+name = "688911"
+hash = "f8b681a6cd7e6c57"
+ext = "css"
+
+[[channels.stable.assets]]
+name = "325619"
+hash = "aee2c4a75521e513"
+ext = "css"
+
+[[channels.stable.assets]]
+name = "423962"
+hash = "aa988306bda8e992"
+ext = "css"
+
+[[channels.stable.assets]]
+name = "658710"
+hash = "c3d832eafee14af2"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -2984,7 +3024,7 @@ ext = "css"
 
 [[channels.stable.assets]]
 name = "734818"
-hash = "cf51f3040b58d2f4"
+hash = "ecadec059b1c801f"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -3134,7 +3174,7 @@ ext = "css"
 
 [[channels.stable.assets]]
 name = "866212"
-hash = "88a715ca92d49a6e"
+hash = "04b05086c13f65a1"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -3144,12 +3184,12 @@ ext = "css"
 
 [[channels.stable.assets]]
 name = "82171"
-hash = "06aa45b6c7dab2b3"
+hash = "b810f32e2255eacc"
 ext = "css"
 
 [[channels.stable.assets]]
-name = "535308"
-hash = "0c99c2e859ee45f3"
+name = "706714"
+hash = "ef0e1d5da9d58cda"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -3343,8 +3383,8 @@ hash = "58a63ab233bd682d"
 ext = "css"
 
 [[channels.stable.assets]]
-name = "521332"
-hash = "a72d27a73473b6fc"
+name = "474750"
+hash = "186cac670759514d"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -3418,8 +3458,8 @@ hash = "edc142fffaf2c30f"
 ext = "css"
 
 [[channels.stable.assets]]
-name = "760662"
-hash = "67da1031f783f3f4"
+name = "821283"
+hash = "0c61ba65bcd25c89"
 ext = "css"
 
 [[channels.stable.assets]]
@@ -3543,11 +3583,11 @@ hash = "8ea992ea8347e7c0"
 ext = "css"
 
 [channels.ptb]
-build_number = 684317
-version_hash = "868a881f737ef645f5ac8bac432660e65127a51e"
-build_id = "868a881f737ef645f5ac8bac432660e65127a51e"
-built_at = "1796199586432"
-last_modified = "Wed, 02 Dec 2026 08:23:08 GMT"
+build_number = 685495
+version_hash = "3c860ba3651ce40f4b1613f45f42e387bfaf7889"
+build_id = "3c860ba3651ce40f4b1613f45f42e387bfaf7889"
+built_at = "1796285950288"
+last_modified = "Thu, 03 Dec 2026 08:22:53 GMT"
 release_channel = "ptb"
 api_version = 9
 gateway_endpoint = "wss://gateway.discord.gg"
@@ -3569,17 +3609,17 @@ adyen_key = "live_E3OQ33V6GVGTXOVQZEAFQJ6DJIDVG6SY"
 braintree_key = "production_ktzp8hfp_49pp2rp4phym7387"
 capabilities = 1767421
 capability_values = [1767421]
-client_build_number = 684317
-scraped_at = "2026-12-02T13:55:56.656862+00:00"
+client_build_number = 685495
+scraped_at = "2026-12-03T16:39:58.650304+00:00"
 
 [[channels.ptb.assets]]
 name = "web"
-hash = "b2a8517734e4d9b1"
+hash = "4b08593fb9e97a11"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "824723"
-hash = "83f506e0ae941eff"
+name = "522528"
+hash = "6bf836ed1d927b2c"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -3608,8 +3648,8 @@ hash = "e4fb77326582e6b7"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "760476"
-hash = "4f1b158aae2c537f"
+name = "304575"
+hash = "178d377c4209053b"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -3628,8 +3668,8 @@ hash = "7b37b52fd82c8370"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "579200"
-hash = "a36c6fbb51fd76b7"
+name = "677603"
+hash = "6860ac970d95de3c"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -3783,8 +3823,8 @@ hash = "e738d2e8c7d5a2c6"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "760662"
-hash = "129fcb17759b8f2c"
+name = "821283"
+hash = "9e06cfc4f87744b1"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -3858,8 +3898,8 @@ hash = "b05bdea445963333"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "521332"
-hash = "ffe754e3531494d6"
+name = "474750"
+hash = "16475b6aa3859ac5"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -4053,13 +4093,13 @@ hash = "b0a2b3055e1ebe9a"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "535308"
-hash = "8a0336e66db43d16"
+name = "706714"
+hash = "e518d888fd175d32"
 ext = "js"
 
 [[channels.ptb.assets]]
 name = "82171"
-hash = "e48a8d1f7588d676"
+hash = "d2c709776a54f075"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -4353,13 +4393,13 @@ hash = "673f66050cb454df"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "183362"
-hash = "dd158bf1434abbb8"
+name = "658710"
+hash = "9e27d9108f6c4253"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "239905"
-hash = "fab6658e041904f5"
+name = "423962"
+hash = "e11c19b03e8a5fce"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -4368,13 +4408,13 @@ hash = "30debf447a21814b"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "335984"
-hash = "0906bba8bba85656"
+name = "688911"
+hash = "853e3804f4e51e75"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "641962"
-hash = "ae1a3c3f23bfa0f7"
+name = "192985"
+hash = "91b9698420760b06"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -4409,7 +4449,7 @@ ext = "js"
 
 [[channels.ptb.assets]]
 name = "916885"
-hash = "da7e8961fc9da5f8"
+hash = "2e3ec82008129b6d"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -4468,8 +4508,8 @@ hash = "d1d42b5c0a079958"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "334168"
-hash = "37d041c20ab60868"
+name = "547859"
+hash = "d766f73faf2da3cb"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -4598,8 +4638,8 @@ hash = "806e5e661413965d"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "256257"
-hash = "5f64dc7bef9ba4b6"
+name = "460915"
+hash = "63347aafb2ab4037"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -4614,7 +4654,7 @@ ext = "js"
 
 [[channels.ptb.assets]]
 name = "212298"
-hash = "ad76762e962de86a"
+hash = "3846f25ebbcd2c93"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -4668,8 +4708,8 @@ hash = "0c7cb90aa2547bcf"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "291103"
-hash = "5c95e7c5054090fc"
+name = "616287"
+hash = "e5d5af3d1647fa6b"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -4688,8 +4728,8 @@ hash = "ff76e86da47e6065"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "398384"
-hash = "a302e6e82ec01949"
+name = "251400"
+hash = "ebb20281f06bd6d2"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -4770,11 +4810,6 @@ ext = "js"
 [[channels.ptb.assets]]
 name = "611137"
 hash = "c1544470877afd97"
-ext = "js"
-
-[[channels.ptb.assets]]
-name = "447272"
-hash = "117b41a0efa7cb27"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -4939,7 +4974,7 @@ ext = "js"
 
 [[channels.ptb.assets]]
 name = "307318"
-hash = "8904b57f3c2e123e"
+hash = "dd36d5446fe4179e"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -5073,13 +5108,13 @@ hash = "0f3f547366b110cc"
 ext = "js"
 
 [[channels.ptb.assets]]
-name = "839772"
-hash = "04fd025a37617b99"
+name = "924526"
+hash = "cb27dab27715fc08"
 ext = "js"
 
 [[channels.ptb.assets]]
 name = "520689"
-hash = "d8fd7bb4ca6288c4"
+hash = "fd39b661a016220b"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -5159,7 +5194,7 @@ ext = "js"
 
 [[channels.ptb.assets]]
 name = "607986"
-hash = "7a19cb6d95dc8d44"
+hash = "21d00e07ea638e3d"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -5209,7 +5244,7 @@ ext = "js"
 
 [[channels.ptb.assets]]
 name = "206303"
-hash = "84677f33e6f1346d"
+hash = "fd2dd61a1547b38d"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -5359,7 +5394,7 @@ ext = "js"
 
 [[channels.ptb.assets]]
 name = "sentry"
-hash = "9b949da7007785e0"
+hash = "e75d4afaab15d5d3"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -5374,7 +5409,7 @@ ext = "js"
 
 [[channels.ptb.assets]]
 name = "fast-connect"
-hash = "8d4f60e96db3f780"
+hash = "d5277c98fa05200f"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -5424,7 +5459,7 @@ ext = "js"
 
 [[channels.ptb.assets]]
 name = "libdiscore-wasm-fetch"
-hash = "e8f1f513f1875501"
+hash = "a570c3d70443b630"
 ext = "js"
 
 [[channels.ptb.assets]]
@@ -5584,7 +5619,7 @@ ext = "css"
 
 [[channels.ptb.assets]]
 name = "206303"
-hash = "2aa10bee583a8b70"
+hash = "4f0dbce56e12e18e"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -5634,7 +5669,7 @@ ext = "css"
 
 [[channels.ptb.assets]]
 name = "607986"
-hash = "b1264fa7d047c72b"
+hash = "d076ccecd014184c"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -5718,8 +5753,8 @@ hash = "f21ef37de6a9ac38"
 ext = "css"
 
 [[channels.ptb.assets]]
-name = "839772"
-hash = "7bb14808391bb1e8"
+name = "924526"
+hash = "958e8ebc3190cd78"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -5854,7 +5889,7 @@ ext = "css"
 
 [[channels.ptb.assets]]
 name = "307318"
-hash = "1e2856d0bdf8ed1f"
+hash = "f345a301b3b05e92"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6018,11 +6053,6 @@ hash = "8dce0f1e2747fc0b"
 ext = "css"
 
 [[channels.ptb.assets]]
-name = "447272"
-hash = "36c2d0036b5c3a53"
-ext = "css"
-
-[[channels.ptb.assets]]
 name = "611137"
 hash = "4ba6cc45bdb53a27"
 ext = "css"
@@ -6103,8 +6133,8 @@ hash = "c6a9beab4ec4bb8a"
 ext = "css"
 
 [[channels.ptb.assets]]
-name = "398384"
-hash = "3d12658413d943f8"
+name = "251400"
+hash = "f8626c6d53dcc48a"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6123,8 +6153,8 @@ hash = "758da9dd88749fce"
 ext = "css"
 
 [[channels.ptb.assets]]
-name = "291103"
-hash = "ce62008e1f50c985"
+name = "616287"
+hash = "c63ed64582356f56"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6144,7 +6174,7 @@ ext = "css"
 
 [[channels.ptb.assets]]
 name = "875762"
-hash = "58ffb07e949b499d"
+hash = "f27d37c0dece664f"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6179,12 +6209,12 @@ ext = "css"
 
 [[channels.ptb.assets]]
 name = "212298"
-hash = "bb00bd41916117f6"
+hash = "60270336de3b80d6"
 ext = "css"
 
 [[channels.ptb.assets]]
 name = "253781"
-hash = "63b02f3f5d17fef5"
+hash = "097fd9feed0c479a"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6193,8 +6223,8 @@ hash = "1874fb507666d71f"
 ext = "css"
 
 [[channels.ptb.assets]]
-name = "256257"
-hash = "4c4c27aa7f397358"
+name = "460915"
+hash = "d0024b3a09eec96a"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6209,7 +6239,7 @@ ext = "css"
 
 [[channels.ptb.assets]]
 name = "747400"
-hash = "a324fc3e25f09906"
+hash = "dec1d05407afafd1"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6224,7 +6254,7 @@ ext = "css"
 
 [[channels.ptb.assets]]
 name = "74853"
-hash = "195c881b72917031"
+hash = "cc600d11c763690c"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6323,8 +6353,8 @@ hash = "7a85f1bc32047727"
 ext = "css"
 
 [[channels.ptb.assets]]
-name = "334168"
-hash = "205077649b660b88"
+name = "547859"
+hash = "568c374ad960afd4"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6384,7 +6414,7 @@ ext = "css"
 
 [[channels.ptb.assets]]
 name = "916885"
-hash = "741ec7d59b9f1c90"
+hash = "4259f6fe33ff6102"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6418,13 +6448,13 @@ hash = "1f97e6c985f66109"
 ext = "css"
 
 [[channels.ptb.assets]]
-name = "641962"
-hash = "e173c580ff10b19f"
+name = "192985"
+hash = "70ca0efbb6149cab"
 ext = "css"
 
 [[channels.ptb.assets]]
-name = "335984"
-hash = "7c0546af4e07a8c6"
+name = "688911"
+hash = "f8b681a6cd7e6c57"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6433,13 +6463,13 @@ hash = "aee2c4a75521e513"
 ext = "css"
 
 [[channels.ptb.assets]]
-name = "239905"
-hash = "282e96b8e9992890"
+name = "423962"
+hash = "aa988306bda8e992"
 ext = "css"
 
 [[channels.ptb.assets]]
-name = "183362"
-hash = "c64d7c484374ed57"
+name = "658710"
+hash = "c3d832eafee14af2"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6574,7 +6604,7 @@ ext = "css"
 
 [[channels.ptb.assets]]
 name = "734818"
-hash = "cf51f3040b58d2f4"
+hash = "ecadec059b1c801f"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6724,7 +6754,7 @@ ext = "css"
 
 [[channels.ptb.assets]]
 name = "866212"
-hash = "88a715ca92d49a6e"
+hash = "04b05086c13f65a1"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6734,12 +6764,12 @@ ext = "css"
 
 [[channels.ptb.assets]]
 name = "82171"
-hash = "06aa45b6c7dab2b3"
+hash = "b810f32e2255eacc"
 ext = "css"
 
 [[channels.ptb.assets]]
-name = "535308"
-hash = "0c99c2e859ee45f3"
+name = "706714"
+hash = "ef0e1d5da9d58cda"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -6933,8 +6963,8 @@ hash = "58a63ab233bd682d"
 ext = "css"
 
 [[channels.ptb.assets]]
-name = "521332"
-hash = "a72d27a73473b6fc"
+name = "474750"
+hash = "186cac670759514d"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -7008,8 +7038,8 @@ hash = "edc142fffaf2c30f"
 ext = "css"
 
 [[channels.ptb.assets]]
-name = "760662"
-hash = "67da1031f783f3f4"
+name = "821283"
+hash = "0c61ba65bcd25c89"
 ext = "css"
 
 [[channels.ptb.assets]]
@@ -7133,11 +7163,11 @@ hash = "8ea992ea8347e7c0"
 ext = "css"
 
 [channels.canary]
-build_number = 684393
-version_hash = "41014edbc004d28d7834e752a5945819de3e115a"
-build_id = "41014edbc004d28d7834e752a5945819de3e115a"
-built_at = "1796218041787"
-last_modified = "Wed, 02 Dec 2026 13:31:09 GMT"
+build_number = 685619
+version_hash = "f125bc9c4fecc37765414ed1ed90f34a3fca24ba"
+build_id = "f125bc9c4fecc37765414ed1ed90f34a3fca24ba"
+built_at = "1796315028419"
+last_modified = "Thu, 03 Dec 2026 16:27:10 GMT"
 release_channel = "canary"
 api_version = 9
 gateway_endpoint = "wss://gateway.discord.gg"
@@ -7159,12 +7189,12 @@ adyen_key = "live_E3OQ33V6GVGTXOVQZEAFQJ6DJIDVG6SY"
 braintree_key = "production_ktzp8hfp_49pp2rp4phym7387"
 capabilities = 1767421
 capability_values = [1767421]
-client_build_number = 684393
-scraped_at = "2026-12-02T13:55:56.656862+00:00"
+client_build_number = 685619
+scraped_at = "2026-12-03T16:39:58.650304+00:00"
 
 [[channels.canary.assets]]
 name = "web"
-hash = "b1bfa7776c7f04eb"
+hash = "eeee6fe4ae6e9ae1"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -7198,8 +7228,8 @@ hash = "e4fb77326582e6b7"
 ext = "js"
 
 [[channels.canary.assets]]
-name = "760476"
-hash = "4f1b158aae2c537f"
+name = "304575"
+hash = "178d377c4209053b"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -7448,8 +7478,8 @@ hash = "b05bdea445963333"
 ext = "js"
 
 [[channels.canary.assets]]
-name = "521332"
-hash = "ffe754e3531494d6"
+name = "474750"
+hash = "16475b6aa3859ac5"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -7943,13 +7973,13 @@ hash = "673f66050cb454df"
 ext = "js"
 
 [[channels.canary.assets]]
-name = "183362"
-hash = "dd158bf1434abbb8"
+name = "658710"
+hash = "9e27d9108f6c4253"
 ext = "js"
 
 [[channels.canary.assets]]
-name = "239905"
-hash = "fab6658e041904f5"
+name = "423962"
+hash = "e11c19b03e8a5fce"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -7958,13 +7988,13 @@ hash = "30debf447a21814b"
 ext = "js"
 
 [[channels.canary.assets]]
-name = "335984"
-hash = "0906bba8bba85656"
+name = "688911"
+hash = "853e3804f4e51e75"
 ext = "js"
 
 [[channels.canary.assets]]
-name = "641962"
-hash = "ae1a3c3f23bfa0f7"
+name = "192985"
+hash = "91b9698420760b06"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -7999,7 +8029,7 @@ ext = "js"
 
 [[channels.canary.assets]]
 name = "916885"
-hash = "da7e8961fc9da5f8"
+hash = "2e3ec82008129b6d"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -8058,8 +8088,8 @@ hash = "d1d42b5c0a079958"
 ext = "js"
 
 [[channels.canary.assets]]
-name = "334168"
-hash = "37d041c20ab60868"
+name = "547859"
+hash = "d766f73faf2da3cb"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -8278,8 +8308,8 @@ hash = "ff76e86da47e6065"
 ext = "js"
 
 [[channels.canary.assets]]
-name = "398384"
-hash = "a302e6e82ec01949"
+name = "251400"
+hash = "ebb20281f06bd6d2"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -8360,11 +8390,6 @@ ext = "js"
 [[channels.canary.assets]]
 name = "611137"
 hash = "c1544470877afd97"
-ext = "js"
-
-[[channels.canary.assets]]
-name = "447272"
-hash = "117b41a0efa7cb27"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -8529,7 +8554,7 @@ ext = "js"
 
 [[channels.canary.assets]]
 name = "307318"
-hash = "8904b57f3c2e123e"
+hash = "dd36d5446fe4179e"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -8669,7 +8694,7 @@ ext = "js"
 
 [[channels.canary.assets]]
 name = "520689"
-hash = "d8fd7bb4ca6288c4"
+hash = "fd39b661a016220b"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -8799,7 +8824,7 @@ ext = "js"
 
 [[channels.canary.assets]]
 name = "206303"
-hash = "84677f33e6f1346d"
+hash = "fd2dd61a1547b38d"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -8949,7 +8974,7 @@ ext = "js"
 
 [[channels.canary.assets]]
 name = "sentry"
-hash = "172640c518b3b5a9"
+hash = "65258f06d56af1d1"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -8964,7 +8989,7 @@ ext = "js"
 
 [[channels.canary.assets]]
 name = "fast-connect"
-hash = "9359f1d17b9966fa"
+hash = "f7f9560adddd84b1"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -9014,7 +9039,7 @@ ext = "js"
 
 [[channels.canary.assets]]
 name = "libdiscore-wasm-fetch"
-hash = "e8f1f513f1875501"
+hash = "a570c3d70443b630"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -9174,7 +9199,7 @@ ext = "css"
 
 [[channels.canary.assets]]
 name = "206303"
-hash = "2aa10bee583a8b70"
+hash = "4f0dbce56e12e18e"
 ext = "css"
 
 [[channels.canary.assets]]
@@ -9444,7 +9469,7 @@ ext = "css"
 
 [[channels.canary.assets]]
 name = "307318"
-hash = "1e2856d0bdf8ed1f"
+hash = "f345a301b3b05e92"
 ext = "css"
 
 [[channels.canary.assets]]
@@ -9608,11 +9633,6 @@ hash = "8dce0f1e2747fc0b"
 ext = "css"
 
 [[channels.canary.assets]]
-name = "447272"
-hash = "36c2d0036b5c3a53"
-ext = "css"
-
-[[channels.canary.assets]]
 name = "611137"
 hash = "4ba6cc45bdb53a27"
 ext = "css"
@@ -9693,8 +9713,8 @@ hash = "c6a9beab4ec4bb8a"
 ext = "css"
 
 [[channels.canary.assets]]
-name = "398384"
-hash = "3d12658413d943f8"
+name = "251400"
+hash = "f8626c6d53dcc48a"
 ext = "css"
 
 [[channels.canary.assets]]
@@ -9913,8 +9933,8 @@ hash = "7a85f1bc32047727"
 ext = "css"
 
 [[channels.canary.assets]]
-name = "334168"
-hash = "205077649b660b88"
+name = "547859"
+hash = "568c374ad960afd4"
 ext = "css"
 
 [[channels.canary.assets]]
@@ -9974,7 +9994,7 @@ ext = "css"
 
 [[channels.canary.assets]]
 name = "916885"
-hash = "741ec7d59b9f1c90"
+hash = "4259f6fe33ff6102"
 ext = "css"
 
 [[channels.canary.assets]]
@@ -10008,13 +10028,13 @@ hash = "1f97e6c985f66109"
 ext = "css"
 
 [[channels.canary.assets]]
-name = "641962"
-hash = "e173c580ff10b19f"
+name = "192985"
+hash = "70ca0efbb6149cab"
 ext = "css"
 
 [[channels.canary.assets]]
-name = "335984"
-hash = "7c0546af4e07a8c6"
+name = "688911"
+hash = "f8b681a6cd7e6c57"
 ext = "css"
 
 [[channels.canary.assets]]
@@ -10023,13 +10043,13 @@ hash = "aee2c4a75521e513"
 ext = "css"
 
 [[channels.canary.assets]]
-name = "239905"
-hash = "282e96b8e9992890"
+name = "423962"
+hash = "aa988306bda8e992"
 ext = "css"
 
 [[channels.canary.assets]]
-name = "183362"
-hash = "c64d7c484374ed57"
+name = "658710"
+hash = "c3d832eafee14af2"
 ext = "css"
 
 [[channels.canary.assets]]
@@ -10164,7 +10184,7 @@ ext = "css"
 
 [[channels.canary.assets]]
 name = "734818"
-hash = "cf51f3040b58d2f4"
+hash = "ecadec059b1c801f"
 ext = "css"
 
 [[channels.canary.assets]]
@@ -10523,8 +10543,8 @@ hash = "58a63ab233bd682d"
 ext = "css"
 
 [[channels.canary.assets]]
-name = "521332"
-hash = "a72d27a73473b6fc"
+name = "474750"
+hash = "186cac670759514d"
 ext = "css"
 
 [[channels.canary.assets]]
