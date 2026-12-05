@@ -1,4 +1,4 @@
-updated_at: "2026-12-04T18:05:28.261684+00:00"
+updated_at: "2026-12-05T01:02:09.895300+00:00"
 channels:
   stable:
     build_number: 686755
@@ -2882,7 +2882,7 @@ channels:
     capability_values:
       - 1767421
     client_build_number: 686755
-    scraped_at: "2026-12-04T18:05:28.261684+00:00"
+    scraped_at: "2026-12-05T01:02:09.895300+00:00"
   ptb:
     build_number: 686755
     version_hash: "20bac4c73309a0f3b948ea8937197be999fe7b99"
@@ -5765,13 +5765,13 @@ channels:
     capability_values:
       - 1767421
     client_build_number: 686755
-    scraped_at: "2026-12-04T18:05:28.261684+00:00"
+    scraped_at: "2026-12-05T01:02:09.895300+00:00"
   canary:
-    build_number: 686960
-    version_hash: "1ac09fd2a099f3ad26e414913df561fb86d8d3ec"
-    build_id: "1ac09fd2a099f3ad26e414913df561fb86d8d3ec"
-    built_at: "1796406255874"
-    last_modified: "Fri, 04 Dec 2026 17:47:45 GMT"
+    build_number: 687752
+    version_hash: "40225b51f42874cc633128260c63a127dc8f5fc0"
+    build_id: "40225b51f42874cc633128260c63a127dc8f5fc0"
+    built_at: "1796431650439"
+    last_modified: "Sat, 05 Dec 2026 00:50:50 GMT"
     release_channel: "canary"
     api_version: 9
     gateway_endpoint: "wss://gateway.discord.gg"
@@ -5789,11 +5789,11 @@ channels:
     assets:
       -
         name: "web"
-        hash: "bcc3b62f4784104a"
+        hash: "1a0edee03ee518fa"
         ext: "js"
       -
         name: "347028"
-        hash: "032ff71a32456290"
+        hash: "c4e15660e6dae1bc"
         ext: "js"
       -
         name: "41814"
@@ -5816,8 +5816,8 @@ channels:
         hash: "e4fb77326582e6b7"
         ext: "js"
       -
-        name: "773387"
-        hash: "836cfc7e69b02de6"
+        name: "848631"
+        hash: "693a714fc1cd8322"
         ext: "js"
       -
         name: "124901"
@@ -6020,8 +6020,8 @@ channels:
         hash: "ffe754e3531494d6"
         ext: "js"
       -
-        name: "77413"
-        hash: "f0bf27eaba77b3f5"
+        name: "797845"
+        hash: "3b0bb69ba31c2bd5"
         ext: "js"
       -
         name: "198496"
@@ -6408,20 +6408,20 @@ channels:
         hash: "673f66050cb454df"
         ext: "js"
       -
-        name: "541292"
-        hash: "0ec77e1dfcca6e65"
+        name: "539309"
+        hash: "12311185983b7485"
         ext: "js"
       -
-        name: "166116"
-        hash: "596ac8edea9e20b4"
+        name: "233820"
+        hash: "7227dd3392e68626"
         ext: "js"
       -
         name: "325619"
         hash: "30debf447a21814b"
         ext: "js"
       -
-        name: "163367"
-        hash: "1b7fde40cc1c61e0"
+        name: "935625"
+        hash: "5c42c8f99f12e852"
         ext: "js"
       -
         name: "192985"
@@ -6896,8 +6896,8 @@ channels:
         hash: "a79370dd6546e8dd"
         ext: "js"
       -
-        name: "668756"
-        hash: "af3564b284982b99"
+        name: "228550"
+        hash: "cb3062cdf4ac2eeb"
         ext: "js"
       -
         name: "110425"
@@ -7040,8 +7040,8 @@ channels:
         hash: "0accfb6019a73988"
         ext: "js"
       -
-        name: "116145"
-        hash: "b6ba51e686198b22"
+        name: "225084"
+        hash: "d289462cda95c23e"
         ext: "js"
       -
         name: "31537"
@@ -7221,7 +7221,7 @@ channels:
         ext: "js"
       -
         name: "sentry"
-        hash: "6046bfd42331e140"
+        hash: "96b7725ba9e3d7ca"
         ext: "js"
       -
         name: "619666"
@@ -7233,7 +7233,7 @@ channels:
         ext: "js"
       -
         name: "fast-connect"
-        hash: "35b1aa70f070f6ee"
+        hash: "07c3d6480dd64ead"
         ext: "js"
       -
         name: "40715"
@@ -7460,8 +7460,8 @@ channels:
         hash: "fa5e0a7018076958"
         ext: "css"
       -
-        name: "116145"
-        hash: "8731e496933246d7"
+        name: "225084"
+        hash: "7e1e8bd78f4440f7"
         ext: "css"
       -
         name: "587882"
@@ -7604,8 +7604,8 @@ channels:
         hash: "3b5d0d2c8770ca55"
         ext: "css"
       -
-        name: "668756"
-        hash: "0c065751ad67b97d"
+        name: "228550"
+        hash: "02d5c29aced3cfb2"
         ext: "css"
       -
         name: "390430"
@@ -8080,20 +8080,20 @@ channels:
         hash: "70ca0efbb6149cab"
         ext: "css"
       -
-        name: "163367"
-        hash: "022fb409a6622c77"
+        name: "935625"
+        hash: "053a2544c06c752a"
         ext: "css"
       -
         name: "325619"
         hash: "aee2c4a75521e513"
         ext: "css"
       -
-        name: "166116"
-        hash: "fcec6f59c13cdcf5"
+        name: "233820"
+        hash: "16c9b1d619a96f91"
         ext: "css"
       -
-        name: "541292"
-        hash: "20b2c3647a63b3b3"
+        name: "539309"
+        hash: "df5926269f9d1aff"
         ext: "css"
       -
         name: "799357"
@@ -8480,8 +8480,8 @@ channels:
         hash: "b0295414976a9ef3"
         ext: "css"
       -
-        name: "77413"
-        hash: "58a63ab233bd682d"
+        name: "797845"
+        hash: "1456a3ce2fbe750f"
         ext: "css"
       -
         name: "521332"
@@ -8655,5 +8655,5 @@ channels:
     capabilities: 1767421
     capability_values:
       - 1767421
-    client_build_number: 686960
-    scraped_at: "2026-12-04T18:05:28.261684+00:00"
+    client_build_number: 687752
+    scraped_at: "2026-12-05T01:02:09.895300+00:00"
