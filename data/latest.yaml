@@ -1,4 +1,4 @@
-updated_at: "2026-12-18T00:42:54.330964+00:00"
+updated_at: "2026-12-18T06:42:12.746883+00:00"
 channels:
   stable:
     build_number: 697750
@@ -2370,7 +2370,7 @@ channels:
     capability_values:
       - 1767421
     client_build_number: 697750
-    scraped_at: "2026-12-18T00:42:54.330964+00:00"
+    scraped_at: "2026-12-18T06:42:12.746883+00:00"
   ptb:
     build_number: 697750
     version_hash: "25faf69df4fd1db31fa505b739515f66039add55"
@@ -4741,13 +4741,13 @@ channels:
     capability_values:
       - 1767421
     client_build_number: 697750
-    scraped_at: "2026-12-18T00:42:54.330964+00:00"
+    scraped_at: "2026-12-18T06:42:12.746883+00:00"
   canary:
-    build_number: 698487
-    version_hash: "45ce4903b45617f51411d0cc9fda473f0147932d"
-    build_id: "45ce4903b45617f51411d0cc9fda473f0147932d"
-    built_at: "1797552997231"
-    last_modified: "Fri, 18 Dec 2026 00:21:24 GMT"
+    build_number: 698678
+    version_hash: "2567d2c85dcf94d44162036408538299c2481066"
+    build_id: "2567d2c85dcf94d44162036408538299c2481066"
+    built_at: "1797575282089"
+    last_modified: "Fri, 18 Dec 2026 06:32:32 GMT"
     release_channel: "canary"
     api_version: 9
     gateway_endpoint: "wss://gateway.discord.gg"
@@ -4765,7 +4765,7 @@ channels:
     assets:
       -
         name: "web"
-        hash: "a563d8fd21d1bea5"
+        hash: "74658fb2bab5c705"
         ext: "js"
       -
         name: "263884"
@@ -4841,7 +4841,7 @@ channels:
         ext: "js"
       -
         name: "226867"
-        hash: "ee411b4eac493f05"
+        hash: "b5e0aa0ae235018c"
         ext: "js"
       -
         name: "480300"
@@ -5293,7 +5293,7 @@ channels:
         ext: "js"
       -
         name: "260373"
-        hash: "377dac3b3ca2286e"
+        hash: "8b6a9a9006562c71"
         ext: "js"
       -
         name: "669287"
@@ -5321,7 +5321,7 @@ channels:
         ext: "js"
       -
         name: "191931"
-        hash: "fed3538f695f7eef"
+        hash: "89db1558270cfce1"
         ext: "js"
       -
         name: "405714"
@@ -5657,7 +5657,7 @@ channels:
         ext: "js"
       -
         name: "530518"
-        hash: "0856c9b632d81d42"
+        hash: "c11670fdafe5ab4a"
         ext: "js"
       -
         name: "25300"
@@ -5865,7 +5865,7 @@ channels:
         ext: "js"
       -
         name: "91996"
-        hash: "34c59bddfce8d250"
+        hash: "7ad48eb295379f84"
         ext: "js"
       -
         name: "493418"
@@ -5933,7 +5933,7 @@ channels:
         ext: "js"
       -
         name: "sentry"
-        hash: "3de0b42d17d9eb56"
+        hash: "434dd50e579582c1"
         ext: "js"
       -
         name: "619666"
@@ -5945,7 +5945,7 @@ channels:
         ext: "js"
       -
         name: "fast-connect"
-        hash: "4215a8ba78c579b4"
+        hash: "ebee4eb1598334a7"
         ext: "js"
       -
         name: "40715"
@@ -6073,7 +6073,7 @@ channels:
         ext: "css"
       -
         name: "91996"
-        hash: "0b0872fd49ae69e4"
+        hash: "ca28db155cada2e7"
         ext: "css"
       -
         name: "790853"
@@ -6281,7 +6281,7 @@ channels:
         ext: "css"
       -
         name: "530518"
-        hash: "c384e553e48de241"
+        hash: "6e3ecbe736f3a9eb"
         ext: "css"
       -
         name: "853564"
@@ -6617,7 +6617,7 @@ channels:
         ext: "css"
       -
         name: "191931"
-        hash: "93a9a26832d6e397"
+        hash: "033d6be7e5190a09"
         ext: "css"
       -
         name: "953032"
@@ -6645,7 +6645,7 @@ channels:
         ext: "css"
       -
         name: "260373"
-        hash: "785646b23fe4497d"
+        hash: "491a4b9d4397697a"
         ext: "css"
       -
         name: "799357"
@@ -7097,7 +7097,7 @@ channels:
         ext: "css"
       -
         name: "226867"
-        hash: "d9daa7dd875e3be5"
+        hash: "56107ff7a3e6ce7e"
         ext: "css"
       -
         name: "952007"
@@ -7119,5 +7119,5 @@ channels:
     capabilities: 1767421
     capability_values:
       - 1767421
-    client_build_number: 698487
-    scraped_at: "2026-12-18T00:42:54.330964+00:00"
+    client_build_number: 698678
+    scraped_at: "2026-12-18T06:42:12.746883+00:00"
