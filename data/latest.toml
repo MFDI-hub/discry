@@ -1,4 +1,4 @@
-updated_at = "2026-12-21T02:15:42.440817+00:00"
+updated_at = "2026-12-21T09:03:07.297353+00:00"
 
 [channels]
 
@@ -30,7 +30,7 @@ braintree_key = "production_ktzp8hfp_49pp2rp4phym7387"
 capabilities = 1767421
 capability_values = [1767421]
 client_build_number = 698700
-scraped_at = "2026-12-21T02:15:42.440817+00:00"
+scraped_at = "2026-12-21T09:03:07.297353+00:00"
 
 [[channels.stable.assets]]
 name = "web"
@@ -2990,7 +2990,7 @@ braintree_key = "production_ktzp8hfp_49pp2rp4phym7387"
 capabilities = 1767421
 capability_values = [1767421]
 client_build_number = 698700
-scraped_at = "2026-12-21T02:15:42.440817+00:00"
+scraped_at = "2026-12-21T09:03:07.297353+00:00"
 
 [[channels.ptb.assets]]
 name = "web"
@@ -5923,11 +5923,11 @@ hash = "4cfdbd1894875761"
 ext = "css"
 
 [channels.canary]
-build_number = 699662
-version_hash = "cee239bc82496854ba462851474e6f274710e6ad"
-build_id = "cee239bc82496854ba462851474e6f274710e6ad"
-built_at = "1797810669968"
-last_modified = "Sun, 20 Dec 2026 23:55:07 GMT"
+build_number = 699679
+version_hash = "3873d050254270e276bed42c03dea916c33b3488"
+build_id = "3873d050254270e276bed42c03dea916c33b3488"
+built_at = "1797834837950"
+last_modified = "Mon, 21 Dec 2026 06:41:44 GMT"
 release_channel = "canary"
 api_version = 9
 gateway_endpoint = "wss://gateway.discord.gg"
@@ -5949,12 +5949,12 @@ adyen_key = "live_E3OQ33V6GVGTXOVQZEAFQJ6DJIDVG6SY"
 braintree_key = "production_ktzp8hfp_49pp2rp4phym7387"
 capabilities = 1767421
 capability_values = [1767421]
-client_build_number = 699662
-scraped_at = "2026-12-21T02:15:42.440817+00:00"
+client_build_number = 699679
+scraped_at = "2026-12-21T09:03:07.297353+00:00"
 
 [[channels.canary.assets]]
 name = "web"
-hash = "1131ea2683408900"
+hash = "32f5251555530b3e"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -7404,7 +7404,7 @@ ext = "js"
 
 [[channels.canary.assets]]
 name = "sentry"
-hash = "361e25035537c8f5"
+hash = "0c9ca8272161ea82"
 ext = "js"
 
 [[channels.canary.assets]]
@@ -7419,7 +7419,7 @@ ext = "js"
 
 [[channels.canary.assets]]
 name = "fast-connect"
-hash = "6d7b362fc695e602"
+hash = "3750570dcd249c4d"
 ext = "js"
 
 [[channels.canary.assets]]
