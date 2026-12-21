@@ -1,4 +1,4 @@
-updated_at: "2026-12-20T22:30:33.112620+00:00"
+updated_at: "2026-12-21T02:15:42.440817+00:00"
 channels:
   stable:
     build_number: 698700
@@ -2378,7 +2378,7 @@ channels:
     capability_values:
       - 1767421
     client_build_number: 698700
-    scraped_at: "2026-12-20T22:30:33.112620+00:00"
+    scraped_at: "2026-12-21T02:15:42.440817+00:00"
   ptb:
     build_number: 698700
     version_hash: "9e6c9ddb6c77fee094f9c05eacd8ee93b2e03a8c"
@@ -4757,13 +4757,13 @@ channels:
     capability_values:
       - 1767421
     client_build_number: 698700
-    scraped_at: "2026-12-20T22:30:33.112620+00:00"
+    scraped_at: "2026-12-21T02:15:42.440817+00:00"
   canary:
-    build_number: 699659
-    version_hash: "d4be06700cced70d513c454f16bca9d435d1d8cd"
-    build_id: "d4be06700cced70d513c454f16bca9d435d1d8cd"
-    built_at: "1797803931259"
-    last_modified: "Sun, 20 Dec 2026 22:02:58 GMT"
+    build_number: 699662
+    version_hash: "cee239bc82496854ba462851474e6f274710e6ad"
+    build_id: "cee239bc82496854ba462851474e6f274710e6ad"
+    built_at: "1797810669968"
+    last_modified: "Sun, 20 Dec 2026 23:55:07 GMT"
     release_channel: "canary"
     api_version: 9
     gateway_endpoint: "wss://gateway.discord.gg"
@@ -4781,7 +4781,7 @@ channels:
     assets:
       -
         name: "web"
-        hash: "836a8f4503d6eeb0"
+        hash: "1131ea2683408900"
         ext: "js"
       -
         name: "263884"
@@ -5941,7 +5941,7 @@ channels:
         ext: "js"
       -
         name: "sentry"
-        hash: "13540af5d959d710"
+        hash: "361e25035537c8f5"
         ext: "js"
       -
         name: "619666"
@@ -5953,7 +5953,7 @@ channels:
         ext: "js"
       -
         name: "fast-connect"
-        hash: "0e9f6ecad9b1d26f"
+        hash: "6d7b362fc695e602"
         ext: "js"
       -
         name: "40715"
@@ -7123,5 +7123,5 @@ channels:
     capabilities: 1767421
     capability_values:
       - 1767421
-    client_build_number: 699659
-    scraped_at: "2026-12-20T22:30:33.112620+00:00"
+    client_build_number: 699662
+    scraped_at: "2026-12-21T02:15:42.440817+00:00"
