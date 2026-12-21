@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:03:07.297353+00:00",
+  "updated_at": "2026-12-21T19:07:36.394213+00:00",
   "channels": {
     "stable": {
       "build_number": 698700,
@@ -2969,7 +2969,7 @@
         1767421
       ],
       "client_build_number": 698700,
-      "scraped_at": "2026-12-21T09:03:07.297353+00:00"
+      "scraped_at": "2026-12-21T19:07:36.394213+00:00"
     },
     "ptb": {
       "build_number": 698700,
@@ -5939,14 +5939,14 @@
         1767421
       ],
       "client_build_number": 698700,
-      "scraped_at": "2026-12-21T09:03:07.297353+00:00"
+      "scraped_at": "2026-12-21T19:07:36.394213+00:00"
     },
     "canary": {
-      "build_number": 699679,
-      "version_hash": "3873d050254270e276bed42c03dea916c33b3488",
-      "build_id": "3873d050254270e276bed42c03dea916c33b3488",
-      "built_at": "1797834837950",
-      "last_modified": "Mon, 21 Dec 2026 06:41:44 GMT",
+      "build_number": 699854,
+      "version_hash": "44b4454124ecfd659d2e57ef94a087b0feac4bbc",
+      "build_id": "44b4454124ecfd659d2e57ef94a087b0feac4bbc",
+      "built_at": "1797879226818",
+      "last_modified": "Mon, 21 Dec 2026 18:58:15 GMT",
       "release_channel": "canary",
       "api_version": 9,
       "gateway_endpoint": "wss://gateway.discord.gg",
@@ -5964,7 +5964,7 @@
       "assets": [
         {
           "name": "web",
-          "hash": "32f5251555530b3e",
+          "hash": "ad4917bb72dc60fd",
           "ext": "js"
         },
         {
@@ -5978,8 +5978,8 @@
           "ext": "js"
         },
         {
-          "name": "177099",
-          "hash": "ca54d75352ec61eb",
+          "name": "15313",
+          "hash": "f9ffbda393d48391",
           "ext": "js"
         },
         {
@@ -6008,8 +6008,8 @@
           "ext": "js"
         },
         {
-          "name": "13960",
-          "hash": "2b200531de0093f2",
+          "name": "27092",
+          "hash": "cae3466c13014206",
           "ext": "js"
         },
         {
@@ -7414,7 +7414,7 @@
         },
         {
           "name": "sentry",
-          "hash": "0c9ca8272161ea82",
+          "hash": "3bedfa89de89b485",
           "ext": "js"
         },
         {
@@ -7429,7 +7429,7 @@
         },
         {
           "name": "fast-connect",
-          "hash": "3750570dcd249c4d",
+          "hash": "24ccea9099aaccf6",
           "ext": "js"
         },
         {
@@ -8893,8 +8893,8 @@
       "capability_values": [
         1767421
       ],
-      "client_build_number": 699679,
-      "scraped_at": "2026-12-21T09:03:07.297353+00:00"
+      "client_build_number": 699854,
+      "scraped_at": "2026-12-21T19:07:36.394213+00:00"
     }
   }
 }
