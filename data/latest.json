@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:07:36.394213+00:00",
+  "updated_at": "2026-12-22T01:32:33.471090+00:00",
   "channels": {
     "stable": {
       "build_number": 698700,
@@ -2969,7 +2969,7 @@
         1767421
       ],
       "client_build_number": 698700,
-      "scraped_at": "2026-12-21T19:07:36.394213+00:00"
+      "scraped_at": "2026-12-22T01:32:33.471090+00:00"
     },
     "ptb": {
       "build_number": 698700,
@@ -5939,14 +5939,14 @@
         1767421
       ],
       "client_build_number": 698700,
-      "scraped_at": "2026-12-21T19:07:36.394213+00:00"
+      "scraped_at": "2026-12-22T01:32:33.471090+00:00"
     },
     "canary": {
-      "build_number": 699854,
-      "version_hash": "44b4454124ecfd659d2e57ef94a087b0feac4bbc",
-      "build_id": "44b4454124ecfd659d2e57ef94a087b0feac4bbc",
-      "built_at": "1797879226818",
-      "last_modified": "Mon, 21 Dec 2026 18:58:15 GMT",
+      "build_number": 700171,
+      "version_hash": "613e96306b3afe4ccf3edb6ef950f4b1027fc60c",
+      "build_id": "613e96306b3afe4ccf3edb6ef950f4b1027fc60c",
+      "built_at": "1797901716338",
+      "last_modified": "Tue, 22 Dec 2026 01:13:05 GMT",
       "release_channel": "canary",
       "api_version": 9,
       "gateway_endpoint": "wss://gateway.discord.gg",
@@ -5964,7 +5964,7 @@
       "assets": [
         {
           "name": "web",
-          "hash": "ad4917bb72dc60fd",
+          "hash": "2f4089a51060b044",
           "ext": "js"
         },
         {
@@ -6008,8 +6008,8 @@
           "ext": "js"
         },
         {
-          "name": "27092",
-          "hash": "cae3466c13014206",
+          "name": "473608",
+          "hash": "b83eb8461fa63530",
           "ext": "js"
         },
         {
@@ -6044,7 +6044,7 @@
         },
         {
           "name": "vnd-emoji",
-          "hash": "04f310dee769e320",
+          "hash": "23cc74a20b6f18d1",
           "ext": "js"
         },
         {
@@ -6363,8 +6363,8 @@
           "ext": "js"
         },
         {
-          "name": "487719",
-          "hash": "c21bbca90e74ead0",
+          "name": "717464",
+          "hash": "a12ff11219284b46",
           "ext": "js"
         },
         {
@@ -6403,8 +6403,8 @@
           "ext": "js"
         },
         {
-          "name": "562722",
-          "hash": "b91fb15b5c13bd52",
+          "name": "340341",
+          "hash": "08082d8029ee40ec",
           "ext": "js"
         },
         {
@@ -6593,13 +6593,13 @@
           "ext": "js"
         },
         {
-          "name": "999272",
-          "hash": "efbb7b8180f1b7b1",
+          "name": "156032",
+          "hash": "b28e6fc646927ea7",
           "ext": "js"
         },
         {
-          "name": "50466",
-          "hash": "81b56089480243a0",
+          "name": "973462",
+          "hash": "14918985a1c406ff",
           "ext": "js"
         },
         {
@@ -6633,8 +6633,8 @@
           "ext": "js"
         },
         {
-          "name": "415366",
-          "hash": "384c9ff430884678",
+          "name": "192985",
+          "hash": "91b9698420760b06",
           "ext": "js"
         },
         {
@@ -7414,7 +7414,7 @@
         },
         {
           "name": "sentry",
-          "hash": "3bedfa89de89b485",
+          "hash": "71b705d2d7d8cecb",
           "ext": "js"
         },
         {
@@ -7429,7 +7429,7 @@
         },
         {
           "name": "fast-connect",
-          "hash": "24ccea9099aaccf6",
+          "hash": "5c9360cc9f02cfb6",
           "ext": "js"
         },
         {
@@ -7824,7 +7824,7 @@
         },
         {
           "name": "507763",
-          "hash": "3a889b1220af01c0",
+          "hash": "3a10d9d59e6e041a",
           "ext": "css"
         },
         {
@@ -8283,8 +8283,8 @@
           "ext": "css"
         },
         {
-          "name": "415366",
-          "hash": "9040569abee23773",
+          "name": "192985",
+          "hash": "70ca0efbb6149cab",
           "ext": "css"
         },
         {
@@ -8318,13 +8318,13 @@
           "ext": "css"
         },
         {
-          "name": "50466",
-          "hash": "81850ae635705e69",
+          "name": "973462",
+          "hash": "90baa071edcc3306",
           "ext": "css"
         },
         {
-          "name": "999272",
-          "hash": "04cd3e25e6237ce1",
+          "name": "156032",
+          "hash": "382112e65cfc870d",
           "ext": "css"
         },
         {
@@ -8513,8 +8513,8 @@
           "ext": "css"
         },
         {
-          "name": "562722",
-          "hash": "11edd7ad50d965e2",
+          "name": "340341",
+          "hash": "8dfef06ad1d355d8",
           "ext": "css"
         },
         {
@@ -8553,8 +8553,8 @@
           "ext": "css"
         },
         {
-          "name": "487719",
-          "hash": "cf6ba84236f163ff",
+          "name": "717464",
+          "hash": "f871b1f1afee2140",
           "ext": "css"
         },
         {
@@ -8893,8 +8893,8 @@
       "capability_values": [
         1767421
       ],
-      "client_build_number": 699854,
-      "scraped_at": "2026-12-21T19:07:36.394213+00:00"
+      "client_build_number": 700171,
+      "scraped_at": "2026-12-22T01:32:33.471090+00:00"
     }
   }
 }
