@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:32:33.471090+00:00",
+  "updated_at": "2026-12-22T09:03:16.155602+00:00",
   "channels": {
     "stable": {
       "build_number": 698700,
@@ -2969,7 +2969,7 @@
         1767421
       ],
       "client_build_number": 698700,
-      "scraped_at": "2026-12-22T01:32:33.471090+00:00"
+      "scraped_at": "2026-12-22T09:03:16.155602+00:00"
     },
     "ptb": {
       "build_number": 698700,
@@ -5939,14 +5939,14 @@
         1767421
       ],
       "client_build_number": 698700,
-      "scraped_at": "2026-12-22T01:32:33.471090+00:00"
+      "scraped_at": "2026-12-22T09:03:16.155602+00:00"
     },
     "canary": {
-      "build_number": 700171,
-      "version_hash": "613e96306b3afe4ccf3edb6ef950f4b1027fc60c",
-      "build_id": "613e96306b3afe4ccf3edb6ef950f4b1027fc60c",
-      "built_at": "1797901716338",
-      "last_modified": "Tue, 22 Dec 2026 01:13:05 GMT",
+      "build_number": 700272,
+      "version_hash": "987b2bf187927d3975c3d451ee76ce52df654275",
+      "build_id": "987b2bf187927d3975c3d451ee76ce52df654275",
+      "built_at": "1797928413476",
+      "last_modified": "Tue, 22 Dec 2026 08:38:17 GMT",
       "release_channel": "canary",
       "api_version": 9,
       "gateway_endpoint": "wss://gateway.discord.gg",
@@ -5964,7 +5964,7 @@
       "assets": [
         {
           "name": "web",
-          "hash": "2f4089a51060b044",
+          "hash": "fd857d5292028e05",
           "ext": "js"
         },
         {
@@ -7064,7 +7064,7 @@
         },
         {
           "name": "530518",
-          "hash": "c11670fdafe5ab4a",
+          "hash": "8e81198e8fc329fc",
           "ext": "js"
         },
         {
@@ -7414,7 +7414,7 @@
         },
         {
           "name": "sentry",
-          "hash": "71b705d2d7d8cecb",
+          "hash": "10c8cffc43678cbc",
           "ext": "js"
         },
         {
@@ -7429,7 +7429,7 @@
         },
         {
           "name": "fast-connect",
-          "hash": "5c9360cc9f02cfb6",
+          "hash": "89b47c45bbf62073",
           "ext": "js"
         },
         {
@@ -7489,7 +7489,7 @@
         },
         {
           "name": "libdiscore-wasm-fetch",
-          "hash": "bc69c9e0d6940d84",
+          "hash": "458b8acbb66d81a4",
           "ext": "js"
         },
         {
@@ -7564,7 +7564,7 @@
         },
         {
           "name": "629457",
-          "hash": "8cd78fa73cf1f875",
+          "hash": "4c62b6d01cf5da47",
           "ext": "css"
         },
         {
@@ -7854,7 +7854,7 @@
         },
         {
           "name": "530518",
-          "hash": "6e3ecbe736f3a9eb",
+          "hash": "860302be5cd61576",
           "ext": "css"
         },
         {
@@ -8893,8 +8893,8 @@
       "capability_values": [
         1767421
       ],
-      "client_build_number": 700171,
-      "scraped_at": "2026-12-22T01:32:33.471090+00:00"
+      "client_build_number": 700272,
+      "scraped_at": "2026-12-22T09:03:16.155602+00:00"
     }
   }
 }
