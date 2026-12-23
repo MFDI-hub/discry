@@ -67,7 +67,7 @@ The hourly GitHub workflow sets `SCRAPER_LATEST_FORMATS` to
 `data/latest.yaml`, and `data/history.json`. At 95 MB the open log is renamed
 `data/history-YYYY-MM-DDTHH-MM-SSZ.json` and a new `data/history.json`
 continues it. That archive is committed too. The same run saves the app page
-and its scripts under `data/client/<channel>/` and replaces a file when the
+and every declared/referenced JavaScript, module and CSS asset under `data/client/<channel>/`, writes a checksum manifest, and replaces a file when the
 body changes.
 
 `--from-repo` fetches the published `latest.json` and does not write files

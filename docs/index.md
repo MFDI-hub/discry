@@ -36,7 +36,7 @@ A normal local run writes two files:
   `channel`, `build_number`, `version_hash`, or `capabilities` changes. An
   empty version hash falls back to `build_id`. At 95 MB the file is renamed
   with the UTC time it closed, and a new `data/history.json` continues the log.
-  The app page and its scripts are saved under `data/client/<channel>/` and
+  The app page and its complete public asset snapshot are saved under `data/client/<channel>/` with a completeness manifest and are
   replaced when the code changes.
 
 The snapshot can also be written as Markdown, CSV, TOML, and YAML. History

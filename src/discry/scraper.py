@@ -7,10 +7,10 @@ import logging
 from datetime import datetime
 from typing import TYPE_CHECKING
 
-from .client_code import ChannelCapture
+from .client_code import CapturedAsset, ChannelCapture
 from .config import Settings, resolve_timezone
 from .errors import DiscryError
-from .extract import assemble_surface, partition_scripts, script_paths
+from .extract import assemble_surface, extract_assets, partition_scripts, script_paths
 from .http_client import request_get
 
 if TYPE_CHECKING:
@@ -115,19 +115,108 @@ def _download_text(url: str, settings: Settings) -> str:
 
 
 async def _download_text_async(url: str, settings: Settings, semaphore: asyncio.Semaphore) -> str:
-    """
-    Download one URL on a worker thread, bounded by ``semaphore``.
-
-    Parameters:
-        url (str): Absolute URL.
-        settings (Settings): Active settings.
-        semaphore (asyncio.Semaphore): Parallel download limit.
-
-    Returns:
-        str: Response body.
-    """
+    """Download one text URL on a worker thread, bounded by the semaphore."""
     async with semaphore:
         return await _in_thread(_download_text, url, settings)
+
+
+def _download_bytes(url: str, settings: Settings) -> bytes:
+    """Download exact public asset bytes with a configured optional size cap."""
+    response = request_get(url, settings)
+    if not response.ok:
+        raise RuntimeError(f"Failed to fetch {url}: HTTP {response.status_code}")
+    content = getattr(response, "content", None)
+    payload = str(response.text or "").encode("utf-8") if content is None else bytes(content)
+    limit = settings.client_max_asset_bytes
+    if limit and len(payload) > limit:
+        raise RuntimeError(f"Asset {url} is {len(payload)} bytes, over the {limit}-byte limit")
+    return payload
+
+
+async def _download_bytes_async(
+    url: str, settings: Settings, semaphore: asyncio.Semaphore
+) -> bytes:
+    """Download one asset on a worker thread, bounded by the semaphore."""
+    async with semaphore:
+        return await _in_thread(_download_bytes, url, settings)
+
+
+def _asset_prefix(settings: Settings) -> str:
+    prefix = settings.asset_prefix
+    if not prefix.startswith("/"):
+        prefix = "/" + prefix
+    if not prefix.endswith("/"):
+        prefix += "/"
+    return prefix
+
+
+def _asset_entry(path: str, settings: Settings) -> tuple[str, str, str, str]:
+    """Return path, name, hash and extension parsed from a content-hashed asset path."""
+    found = extract_assets(path, settings)
+    if len(found) != 1:
+        raise ValueError(f"Not a supported content-hashed asset path: {path}")
+    asset = found[0]
+    return path, asset.name, asset.content_hash, str(asset.ext.value)
+
+
+async def _capture_all_assets(
+    html: str,
+    linked: tuple[str, ...],
+    reused: dict[str, bytes],
+    settings: Settings,
+    base: str,
+) -> tuple[CapturedAsset, ...]:
+    """Fetch every declared/referenced asset, reusing linked script downloads."""
+    prefix = _asset_prefix(settings)
+    pending: list[tuple[str, str, str, str]] = []
+    seen: set[str] = set()
+
+    def add_from(text: str) -> None:
+        for item in extract_assets(text, settings):
+            ext = item.ext.value
+            path = f"{prefix}{item.name}.{item.content_hash}.{ext}"
+            if path not in seen:
+                seen.add(path)
+                pending.append((path, item.name, item.content_hash, ext))
+
+    add_from(html)
+    for path in linked:
+        try:
+            entry = _asset_entry(path, settings)
+        except ValueError:
+            continue
+        if path not in seen:
+            seen.add(path)
+            pending.append(entry)
+    results: list[CapturedAsset] = []
+    semaphore = asyncio.Semaphore(settings.download_concurrency)
+    index = 0
+    while index < len(pending):
+        batch = pending[index : index + settings.download_concurrency]
+        index += len(batch)
+        tasks = []
+        for path, _name, _hash, _ext in batch:
+            url = path if path.startswith("http") else f"{base}{path}"
+            if path in reused:
+
+                async def ready(payload: bytes = reused[path]):
+                    return payload
+
+                tasks.append(ready())
+            else:
+                tasks.append(_download_bytes_async(url, settings, semaphore))
+        fetched = await asyncio.gather(*tasks, return_exceptions=True)
+        for (path, name, content_hash, ext), result in zip(batch, fetched, strict=True):
+            url = f"{base}{path}"
+            if isinstance(result, BaseException):
+                logger.warning("Asset %s failed: %s", path, result)
+                results.append(CapturedAsset(path, name, content_hash, ext, url, None, str(result)))
+                continue
+            payload = bytes(result)
+            results.append(CapturedAsset(path, name, content_hash, ext, url, payload))
+            if ext.lower() in {"js", "mjs", "css"}:
+                add_from(payload.decode("utf-8", errors="ignore"))
+    return tuple(results)
 
 
 async def _download_paths(paths: list[str], settings: Settings, base: str) -> dict[str, str]:
@@ -262,6 +351,7 @@ async def capture_channel(
         settings=settings,
     )
     downloaded: dict[str, str] = {}
+    downloaded_raw: dict[str, bytes] = {}
     attempted: set[str] = set()
     base = _asset_base(settings, domain)
     if not (
@@ -292,6 +382,7 @@ async def capture_channel(
                 if body is None:
                     continue
                 downloaded[path] = body
+                downloaded_raw[path] = body.encode("utf-8")
                 bodies.append(body)
             surface = assemble_surface(
                 channel=channel,
@@ -312,11 +403,22 @@ async def capture_channel(
         if room > 0:
             extra = [*pending_priority, *pending_rest][:room]
             attempted.update(extra)
-            downloaded.update(await _download_paths(extra, settings, base))
+            extra_found = await _download_paths(extra, settings, base)
+            downloaded.update(extra_found)
+            for path, body in extra_found.items():
+                downloaded_raw[path] = body.encode("utf-8")
+    linked = tuple(script_paths(html, settings))
+    assets: tuple[CapturedAsset, ...] = ()
+    asset_mode = "linked_only"
+    if settings.save_client and settings.save_client_assets:
+        assets = await _capture_all_assets(html, linked, downloaded_raw, settings, base)
+        asset_mode = "complete"
     return ChannelCapture(
         surface=surface,
         page=html,
         scripts=_ordered_scripts(html, downloaded, settings),
+        assets=assets,
+        asset_mode=asset_mode,
     )
 
 

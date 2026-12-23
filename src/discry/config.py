@@ -135,8 +135,12 @@ class Settings:
         history_rotate_bytes (int): Close the open history file when a write
             would reach this size. The closed file is renamed with the UTC
             time of the change, and later rows continue in a new file.
-        save_client (bool): Save the app page and its scripts under
-            ``data/client`` when true.
+        save_client (bool): Save the complete app page and client assets
+            under ``data/client`` when true.
+        save_client_assets (bool): Download every content-hashed client asset
+            for a saved capture. False keeps the legacy linked-scripts-only mode.
+        client_max_asset_bytes (int): Refuse a single client asset larger than
+            this many bytes. Zero means no limit.
         client_dir (str | None): Directory for that copy. None uses
             ``data_dir / client``.
         write_output (bool): Write files after a scrape when true.
@@ -237,6 +241,8 @@ class Settings:
     history_dir: str | None = None
     history_rotate_bytes: int = DEFAULT_HISTORY_ROTATE_BYTES
     save_client: bool = True
+    save_client_assets: bool = True
+    client_max_asset_bytes: int = 0
     client_dir: str | None = None
     write_output: bool = True
     write_on_fetch: bool = False
@@ -382,6 +388,8 @@ class Settings:
             raise ValueError("max_files must be at least 1")
         if self.download_concurrency < 1:
             raise ValueError("download_concurrency must be at least 1")
+        if self.client_max_asset_bytes < 0:
+            raise ValueError("client_max_asset_bytes must be zero or greater")
         if self.channel_concurrency < 1:
             raise ValueError("channel_concurrency must be at least 1")
         if not self.channels:
@@ -540,6 +548,7 @@ for _name in (
     "capability_ternary_max_digits",
     "build_number_min_digits",
     "history_rotate_bytes",
+    "client_max_asset_bytes",
 ):
     _kind(_name, "int")
 for _name in (
@@ -549,6 +558,7 @@ for _name in (
     "write_output",
     "write_on_fetch",
     "save_client",
+    "save_client_assets",
     "drop_nulls",
     "timestamp_microseconds",
     "continue_on_error",

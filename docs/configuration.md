@@ -85,7 +85,9 @@ There is no flag that turns `from_repo` or `write_on_fetch` back off. Use
 | `latest_dir` | unset | `SCRAPER_LATEST_DIR` | Snapshot directory. Unset uses `data_dir` |
 | `history_dir` | unset | `SCRAPER_HISTORY_DIR` | History directory. Unset uses `data_dir` |
 | `history_rotate_bytes` | `95000000` | `SCRAPER_HISTORY_ROTATE_BYTES` | Close the open history file at this size. The closed file is renamed with the UTC time, and new rows continue in a new file |
-| `save_client` | `true` | `SCRAPER_SAVE_CLIENT` | Save the app page and its scripts under `data/client`, and replace a file when its body changes |
+| `save_client` | `true` | `SCRAPER_SAVE_CLIENT` | Save the app page, linked scripts and by default every declared content-hashed client asset under `data/client` |
+| `save_client_assets` | `true` | `SCRAPER_SAVE_CLIENT_ASSETS` | Capture every JavaScript, module and CSS asset with exact bytes and checksums. `false` keeps linked-scripts-only mode |
+| `client_max_asset_bytes` | `0` | `SCRAPER_CLIENT_MAX_ASSET_BYTES` | Refuse one asset larger than this many bytes; `0` means no limit. A refused asset makes the snapshot incomplete |
 | `client_dir` | unset | `SCRAPER_CLIENT_DIR` | Directory for that copy. Unset uses `data/client` |
 | `data_dir` | `data` | `SCRAPER_DATA_DIR` | Directory used when a specific directory is unset |
 | `write_output` | `true` | `SCRAPER_WRITE_OUTPUT` | Write files after a scrape |

@@ -39,6 +39,8 @@ download_concurrency = 8
 # The closed file is history-YYYY-MM-DDTHH-MM-SSZ.json.
 # history_rotate_bytes = 95000000
 # save_client = true
+# save_client_assets = true
+# client_max_asset_bytes = 0
 # client_dir = ""
 # write_output = true
 # write_on_fetch = false
