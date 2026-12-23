@@ -1,16 +1,21 @@
 from __future__ import annotations
 
 import asyncio
+import hashlib
+import json
 from datetime import datetime, timezone
-from typing import TYPE_CHECKING
 
-from discry.client_code import ChannelCapture, logical_script_name, write_client_files
+import pytest
+
+from discry.client_code import (
+    CapturedAsset,
+    ChannelCapture,
+    logical_script_name,
+    write_client_files,
+)
 from discry.config import Settings
 from discry.models import ClientSurface
 from discry.scraper import capture_channel
-
-if TYPE_CHECKING:
-    import pytest
 
 
 def _surface(channel: str = "stable") -> ClientSurface:
@@ -144,3 +149,110 @@ def test_save_client_false_stops_once_the_surface_is_complete(
     ).surface
     assert surface.capabilities == 1767421
     assert seen == ["https://discord.com/app"]
+
+
+def _asset(path: str, payload: bytes) -> CapturedAsset:
+    base = path.rsplit("/", 1)[-1]
+    stem, ext = base.rsplit(".", 1)
+    name, digest = stem.rsplit(".", 1)
+    return CapturedAsset(path, name, digest, ext, "https://discord.com" + path, payload)
+
+
+def test_complete_snapshot_manifest_collision_and_incomplete_preservation(tmp_path) -> None:
+    from discry.client_code import IncompleteClientCaptureError
+
+    settings = Settings().validate()
+    assets = (
+        _asset("/assets/web.0123456789abcdef.js", b"web-one"),
+        _asset("/assets/style.abcdef0123456789.css", b"\xff\x00css"),
+        CapturedAsset(
+            "/assets/other.1111111111111111.js", "other", "1111111111111111", "js", "u", b"other"
+        ),
+    )
+    capture = ChannelCapture(_surface(), "<html></html>", assets=assets, asset_mode="complete")
+    write_client_files(tmp_path, [capture], settings)
+    root = tmp_path / "client" / "stable"
+    manifest = json.loads((root / "client_manifest.json").read_text(encoding="utf-8"))
+    assert manifest["complete"] is True and manifest["expected_assets"] == 3
+    assert manifest["captured_assets"] == 3 and manifest["failed"] == []
+    assert manifest["mode"] == "complete"
+    assert len(manifest["files"]) == 4  # page plus three assets
+    css = next(x for x in manifest["files"] if x["ext"] == "css")
+    assert (root / "style.css").read_bytes() == b"\xff\x00css"
+    assert css["sha256"] == hashlib.sha256(b"\xff\x00css").hexdigest()
+    before = {p.name: p.read_bytes() for p in root.iterdir() if p.is_file()}
+    bad = ChannelCapture(
+        _surface(),
+        "<html></html>",
+        assets=(
+            assets[0],
+            CapturedAsset(
+                "/assets/bad.2222222222222222.js",
+                "bad",
+                "2222222222222222",
+                "js",
+                "u",
+                None,
+                "HTTP 503",
+            ),
+        ),
+        asset_mode="complete",
+    )
+    with pytest.raises(IncompleteClientCaptureError, match="1 of 2 assets failed"):
+        write_client_files(tmp_path, [bad], settings)
+    assert {p.name: p.read_bytes() for p in root.iterdir() if p.is_file()} == before
+    assert any(p.name.startswith(".") for p in tmp_path.rglob("*")) is False
+
+
+def test_capture_downloads_recursive_css_js_and_reuses_linked_scripts(monkeypatch) -> None:
+    seen: list[str] = []
+    html = (
+        '<script>window.GLOBAL_ENV = {"BUILD_NUMBER":"12","VERSION_HASH":"'
+        + ("d" * 40)
+        + '","RELEASE_CHANNEL":"stable"}</script>'
+        '<script src="/assets/web.0123456789abcdef.js"></script>'
+        '<link rel="stylesheet" href="/assets/style.abcdef0123456789.css">'
+    )
+    bodies = {
+        "/assets/web.0123456789abcdef.js": b"var nested='/assets/nested.aaaaaaaaaaaaaaaa.js';",
+        "/assets/style.abcdef0123456789.css": b"body{background:url('/assets/style2.bbbbbbbbbbbbbbbb.css')}",
+        "/assets/nested.aaaaaaaaaaaaaaaa.js": b"nested",
+        "/assets/style2.bbbbbbbbbbbbbbbb.css": b"\xffstyled",
+    }
+
+    class Response:
+        def __init__(self, body: bytes) -> None:
+            self.content = body
+            self.text = body.decode("utf-8", errors="replace")
+            self.status_code = 200
+            self.ok = True
+            self.headers: dict[str, str] = {}
+
+    def fake_get(url: str, settings: Settings) -> Response:
+        del settings
+        seen.append(url)
+        if url.endswith("/app"):
+            return Response(html.encode())
+        path = "/" + url.split("://", 1)[-1].split("/", 1)[-1]
+        if path in bodies:
+            return Response(bodies[path])
+        raise AssertionError(url)
+
+    monkeypatch.setattr("discry.scraper.request_get", fake_get)
+    capture = asyncio.run(capture_channel("stable", settings=Settings().validate()))
+    assert capture.complete and capture.asset_mode == "complete"
+    paths = {a.path: a.payload for a in capture.assets}
+    assert set(paths) == set(bodies)
+    assert paths["/assets/style2.bbbbbbbbbbbbbbbb.css"] == b"\xffstyled"
+    assert seen.count("https://discord.com/assets/web.0123456789abcdef.js") == 1
+    assert len(seen) == 5
+
+
+def test_client_opt_out_and_size_limit_validation() -> None:
+    with pytest.raises(ValueError, match="client_max_asset_bytes"):
+        Settings(client_max_asset_bytes=-1).validate()
+    settings = Settings(
+        save_client=True, save_client_assets=False, client_max_asset_bytes=10
+    ).validate()
+    assert settings.save_client_assets is False
+    assert Settings().save_client_assets is True

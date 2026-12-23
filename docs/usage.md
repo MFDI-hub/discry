@@ -143,7 +143,8 @@ and `output_formats = ["json"]`.
 | `data/history.json` | Same runs. Also written when `json` is not an output format, because it is the append log | One object per observed build in the open file |
 | `data/history-YYYY-MM-DDTHH-MM-SSZ.json` | The open log reaches `history_rotate_bytes` (95 MB) | The closed part of the same log |
 | `data/client/<channel>/app.html` | `save_client` is true | The app page for that channel |
-| `data/client/<channel>/<name>.js` | Same runs | A script linked from that page. The content hash is removed from the file name |
+| `data/client/<channel>/<name>.<ext>` | Same runs | Every linked/declared/referenced JavaScript, module and CSS asset, named without its content hash |
+| `data/client/<channel>/client_manifest.json` | Same runs | Sorted file metadata, SHA-256 checksums, expected/captured counts and failures |
 | `data/latest.md` | `md` is in `latest_formats`, or in `output_formats` when `latest_formats` is empty | Snapshot as Markdown tables |
 | `data/latest.csv` | `csv` selected the same way | One row per channel. Nested values are JSON strings |
 | `data/latest.toml` | `toml` selected the same way | Snapshot as TOML tables. Nulls are empty strings |
@@ -231,23 +232,23 @@ continue in a new `{history_filename}.json`. A second close in the same
 second is named `...Z-2`. This stays under GitHub's 100 MB file limit. A
 single row that is already larger than the limit is still written.
 
-### Client code
+### Client assets
 
-`save_client` writes the app page and the scripts it links under `data/client`.
-The default directory is `data/client`. `client_dir` replaces it.
+By default `save_client` writes the page, linked scripts and every declared or referenced content-hashed JavaScript, module and stylesheet under `data/client`. The default directory is `data/client`; `client_dir` replaces it. Asset names omit the content hash, for example `/assets/web.<hash>.js` becomes `web.js`. If different payloads claim the same logical name, the collision is saved under its original hashed filename.
 
 ```text
 data/client/stable/app.html
 data/client/stable/web.js
-data/client/stable/fast-connect.js
-data/client/ptb/app.html
-data/client/canary/app.html
+data/client/stable/274388.js
+data/client/stable/<stylesheet>.css
+data/client/stable/client_manifest.json
 ```
 
-`/assets/web.<hash>.js` is stored as `web.js`. The same path is used for the
-next build, and the file is rewritten only when the body changed. A script
-the page no longer links is deleted. `--from-repo` does not write this tree.
-`save_client = false` skips the extra downloads and the directory.
+Downloads reuse scripts already fetched to assemble the surface. References found in downloaded JS/CSS are followed to a fixed point with bounded concurrency. Bytes are preserved exactly. `client_manifest.json` records mode, completeness, build identity, expected/captured asset counts, sorted files with original paths and SHA-256 checksums, and any failed URLs. It contains no timestamps or machine paths.
+
+Changed files are atomically replaced and unchanged files keep their mtime. A channel is published only after all expected assets succeeded; on any required download failure the previous complete snapshot is left intact and the command reports the incomplete capture. Stale files are removed only after a complete new snapshot is published. Set `save_client_assets = false` for the legacy linked-scripts-only mode. `client_max_asset_bytes` bounds a single asset (zero means unlimited); an over-limit asset counts as a failure. `save_client = false` performs no extra downloads and writes nothing. `--from-repo` does not write this tree.
+
+Complete captures are substantially larger than linked scripts and become part of Git history on updates. Older builds remain available through Git history; the working tree holds the latest complete snapshot per channel.
 
 ## Time
 

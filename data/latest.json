@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:25:08.464824+00:00",
+  "updated_at": "2026-12-23T18:30:22.356268+00:00",
   "channels": {
     "stable": {
       "build_number": 700444,
@@ -2969,7 +2969,7 @@
         1767421
       ],
       "client_build_number": 700444,
-      "scraped_at": "2026-12-23T17:25:08.464824+00:00"
+      "scraped_at": "2026-12-23T18:30:22.356268+00:00"
     },
     "ptb": {
       "build_number": 700817,
@@ -5949,14 +5949,14 @@
         1767421
       ],
       "client_build_number": 700817,
-      "scraped_at": "2026-12-23T17:25:08.464824+00:00"
+      "scraped_at": "2026-12-23T18:30:22.356268+00:00"
     },
     "canary": {
-      "build_number": 700823,
-      "version_hash": "c13fade4356882ed575fc1a32f0b32bd7013ba9a",
-      "build_id": "c13fade4356882ed575fc1a32f0b32bd7013ba9a",
-      "built_at": "1798043048250",
-      "last_modified": "Wed, 23 Dec 2026 16:27:58 GMT",
+      "build_number": 700887,
+      "version_hash": "20b520ce40752c1fd252f456c3771efe0b5c7cc0",
+      "build_id": "20b520ce40752c1fd252f456c3771efe0b5c7cc0",
+      "built_at": "1798050007932",
+      "last_modified": "Wed, 23 Dec 2026 18:24:43 GMT",
       "release_channel": "canary",
       "api_version": 9,
       "gateway_endpoint": "wss://gateway.discord.gg",
@@ -5974,7 +5974,7 @@
       "assets": [
         {
           "name": "web",
-          "hash": "2418315083619f59",
+          "hash": "d6d58c66d81de178",
           "ext": "js"
         },
         {
@@ -7424,7 +7424,7 @@
         },
         {
           "name": "sentry",
-          "hash": "f373b6d6de320103",
+          "hash": "59c19bafeff5599d",
           "ext": "js"
         },
         {
@@ -7439,7 +7439,7 @@
         },
         {
           "name": "fast-connect",
-          "hash": "3052e430e70e4e7f",
+          "hash": "082f10c829bae835",
           "ext": "js"
         },
         {
@@ -8903,8 +8903,8 @@
       "capability_values": [
         1767421
       ],
-      "client_build_number": 700823,
-      "scraped_at": "2026-12-23T17:25:08.464824+00:00"
+      "client_build_number": 700887,
+      "scraped_at": "2026-12-23T18:30:22.356268+00:00"
     }
   }
 }
