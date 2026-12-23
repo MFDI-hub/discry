@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "build_number": 700444,
-  "version_hash": "05e526a7e232fc1142da04541299ecd12fd4d2b3",
+  "build_number": 700817,
+  "version_hash": "99135869e21828fca888b077da0bf5f3cf790bb2",
   "mode": "complete",
   "complete": true,
-  "expected_assets": 586,
-  "captured_assets": 586,
+  "expected_assets": 588,
+  "captured_assets": 588,
   "files": [
     {
       "path": "10071.css",
@@ -2601,22 +2601,22 @@
     {
       "path": "520689.css",
       "role": "asset",
-      "original_path": "/assets/520689.ef6e542f340a9940.css",
+      "original_path": "/assets/520689.a96f821bdbd01827.css",
       "name": "520689",
-      "hash": "ef6e542f340a9940",
+      "hash": "a96f821bdbd01827",
       "ext": "css",
-      "bytes": 3661,
-      "sha256": "3313e8f938ed921fe2f5f780c4a06a93165f123e0c8707d04cfca3aece2b200d"
+      "bytes": 3500,
+      "sha256": "44dd12b700c7e5e61a92f17b399548660adf6031175d9485e1f917dd7fc49086"
     },
     {
       "path": "520689.js",
       "role": "asset",
-      "original_path": "/assets/520689.44f52db091ad1a7f.js",
+      "original_path": "/assets/520689.e3f4500d24a802a7.js",
       "name": "520689",
-      "hash": "44f52db091ad1a7f",
+      "hash": "e3f4500d24a802a7",
       "ext": "js",
-      "bytes": 743,
-      "sha256": "d390d0f52e2cefac6c3824bfb592983187cc79af154548a14135f06603f77cc4"
+      "bytes": 721,
+      "sha256": "b14b6d4a9bf8c7acba73e267c1887d8fb5f13725942c116325bbf02ac3ee0075"
     },
     {
       "path": "527542.js",
@@ -3457,6 +3457,26 @@
       "ext": "js",
       "bytes": 864659,
       "sha256": "f1bd8268e30b8b7bace6d7f30e68b6dde795e4fb8885df71dd26702651b2c2bb"
+    },
+    {
+      "path": "646958.css",
+      "role": "asset",
+      "original_path": "/assets/646958.0324eae1a1848fcd.css",
+      "name": "646958",
+      "hash": "0324eae1a1848fcd",
+      "ext": "css",
+      "bytes": 180,
+      "sha256": "7807ab3d269a5285764309f28122ccec03236f67e06eac03a40e069dfbb49ede"
+    },
+    {
+      "path": "646958.js",
+      "role": "asset",
+      "original_path": "/assets/646958.c96e2755c7ee9956.js",
+      "name": "646958",
+      "hash": "c96e2755c7ee9956",
+      "ext": "js",
+      "bytes": 192,
+      "sha256": "74840435dddd9350fbfff18ea4a825e072c34af5656076513331709639d6dcf2"
     },
     {
       "path": "650195.css",
@@ -5825,18 +5845,18 @@
       "name": null,
       "hash": null,
       "ext": null,
-      "bytes": 67281,
-      "sha256": "7849601e553b60a60f93cb57d70a13aae2ed8799554b287c82f6f47b1925fe38"
+      "bytes": 67429,
+      "sha256": "da725153c30cfe2ce46676095ec6197aa4b82c3fa802c07e85f3c9a85c8ce492"
     },
     {
       "path": "fast-connect.js",
       "role": "asset",
-      "original_path": "/assets/fast-connect.a3bc7ae240127f84.js",
+      "original_path": "/assets/fast-connect.5ec2da14d8732527.js",
       "name": "fast-connect",
-      "hash": "a3bc7ae240127f84",
+      "hash": "5ec2da14d8732527",
       "ext": "js",
       "bytes": 34294,
-      "sha256": "8dc35c9d2a749dab964b74794b179c2c9b04a5888b694b8152701aedaa5a2627"
+      "sha256": "442209a97e77c0fde0b2f4a08c5ca0aa1b1aa14935d6f1e20cb728c890b1adfb"
     },
     {
       "path": "libdiscore-wasm-fetch.js",
@@ -5851,12 +5871,12 @@
     {
       "path": "sentry.js",
       "role": "asset",
-      "original_path": "/assets/sentry.3fe92d956333ea73.js",
+      "original_path": "/assets/sentry.411e8f5095b1603d.js",
       "name": "sentry",
-      "hash": "3fe92d956333ea73",
+      "hash": "411e8f5095b1603d",
       "ext": "js",
       "bytes": 4229,
-      "sha256": "0c42baa1c7f43f23bb5e3018ad6b36cd3cca516081ce9e6f121365d3b75c8187"
+      "sha256": "81b295e8e4f2d544944d8608748e051655cf18d57794a5fc63082530a71b1848"
     },
     {
       "path": "vnd-emoji.js",
@@ -5871,12 +5891,12 @@
     {
       "path": "web.js",
       "role": "asset",
-      "original_path": "/assets/web.620ac19e7fa507e5.js",
+      "original_path": "/assets/web.c1abb343fd4e9e5d.js",
       "name": "web",
-      "hash": "620ac19e7fa507e5",
+      "hash": "c1abb343fd4e9e5d",
       "ext": "js",
-      "bytes": 13632424,
-      "sha256": "a36936e16590f40fd33490fbee37892bedef7b73d741ba64f6d70734b538df1a"
+      "bytes": 13632615,
+      "sha256": "9af6f45ac5e7142ea9e4553ca47e0d44dedc324b8efb20baef3df122ea85352b"
     }
   ],
   "failed": []

@@ -1566,5 +1566,33 @@
     "release_channel": "canary",
     "built_at": "1798050007932",
     "first_seen": "2026-12-23T18:30:22.356268+00:00"
+  },
+  {
+    "channel": "stable",
+    "build_number": 700817,
+    "version_hash": "99135869e21828fca888b077da0bf5f3cf790bb2",
+    "build_id": "99135869e21828fca888b077da0bf5f3cf790bb2",
+    "capabilities": 1767421,
+    "capability_values": [
+      1767421
+    ],
+    "client_build_number": 700817,
+    "release_channel": "stable",
+    "built_at": "1798042011304",
+    "first_seen": "2026-12-23T23:08:00.239858+00:00"
+  },
+  {
+    "channel": "canary",
+    "build_number": 701102,
+    "version_hash": "99f30d3c5f26d564c489839994ca6e1ec837789c",
+    "build_id": "99f30d3c5f26d564c489839994ca6e1ec837789c",
+    "capabilities": 1767421,
+    "capability_values": [
+      1767421
+    ],
+    "client_build_number": 701102,
+    "release_channel": "canary",
+    "built_at": "1798065553035",
+    "first_seen": "2026-12-23T23:08:00.239858+00:00"
   }
 ]

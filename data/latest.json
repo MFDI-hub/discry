@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23T18:30:22.356268+00:00",
+  "updated_at": "2026-12-23T23:08:00.239858+00:00",
   "channels": {
     "stable": {
-      "build_number": 700444,
-      "version_hash": "05e526a7e232fc1142da04541299ecd12fd4d2b3",
-      "build_id": "05e526a7e232fc1142da04541299ecd12fd4d2b3",
-      "built_at": "1797968532088",
-      "last_modified": "Tue, 22 Dec 2026 19:46:18 GMT",
+      "build_number": 700817,
+      "version_hash": "99135869e21828fca888b077da0bf5f3cf790bb2",
+      "build_id": "99135869e21828fca888b077da0bf5f3cf790bb2",
+      "built_at": "1798042011304",
+      "last_modified": "Wed, 23 Dec 2026 16:10:51 GMT",
       "release_channel": "stable",
       "api_version": 9,
       "gateway_endpoint": "wss://gateway.discord.gg",
@@ -24,7 +24,7 @@
       "assets": [
         {
           "name": "web",
-          "hash": "620ac19e7fa507e5",
+          "hash": "c1abb343fd4e9e5d",
           "ext": "js"
         },
         {
@@ -1229,12 +1229,17 @@
         },
         {
           "name": "520689",
-          "hash": "44f52db091ad1a7f",
+          "hash": "e3f4500d24a802a7",
           "ext": "js"
         },
         {
           "name": "517450",
           "hash": "5d0ae3908200d65a",
+          "ext": "js"
+        },
+        {
+          "name": "646958",
+          "hash": "c96e2755c7ee9956",
           "ext": "js"
         },
         {
@@ -1484,7 +1489,7 @@
         },
         {
           "name": "sentry",
-          "hash": "3fe92d956333ea73",
+          "hash": "411e8f5095b1603d",
           "ext": "js"
         },
         {
@@ -1499,7 +1504,7 @@
         },
         {
           "name": "fast-connect",
-          "hash": "a3bc7ae240127f84",
+          "hash": "5ec2da14d8732527",
           "ext": "js"
         },
         {
@@ -1823,13 +1828,18 @@
           "ext": "css"
         },
         {
+          "name": "646958",
+          "hash": "0324eae1a1848fcd",
+          "ext": "css"
+        },
+        {
           "name": "517450",
           "hash": "25aace6055ec5fa0",
           "ext": "css"
         },
         {
           "name": "520689",
-          "hash": "ef6e542f340a9940",
+          "hash": "a96f821bdbd01827",
           "ext": "css"
         },
         {
@@ -2968,8 +2978,8 @@
       "capability_values": [
         1767421
       ],
-      "client_build_number": 700444,
-      "scraped_at": "2026-12-23T18:30:22.356268+00:00"
+      "client_build_number": 700817,
+      "scraped_at": "2026-12-23T23:08:00.239858+00:00"
     },
     "ptb": {
       "build_number": 700817,
@@ -5949,14 +5959,14 @@
         1767421
       ],
       "client_build_number": 700817,
-      "scraped_at": "2026-12-23T18:30:22.356268+00:00"
+      "scraped_at": "2026-12-23T23:08:00.239858+00:00"
     },
     "canary": {
-      "build_number": 700887,
-      "version_hash": "20b520ce40752c1fd252f456c3771efe0b5c7cc0",
-      "build_id": "20b520ce40752c1fd252f456c3771efe0b5c7cc0",
-      "built_at": "1798050007932",
-      "last_modified": "Wed, 23 Dec 2026 18:24:43 GMT",
+      "build_number": 701102,
+      "version_hash": "99f30d3c5f26d564c489839994ca6e1ec837789c",
+      "build_id": "99f30d3c5f26d564c489839994ca6e1ec837789c",
+      "built_at": "1798065553035",
+      "last_modified": "Wed, 23 Dec 2026 22:43:09 GMT",
       "release_channel": "canary",
       "api_version": 9,
       "gateway_endpoint": "wss://gateway.discord.gg",
@@ -5974,7 +5984,7 @@
       "assets": [
         {
           "name": "web",
-          "hash": "d6d58c66d81de178",
+          "hash": "5a45cf58f6a721a7",
           "ext": "js"
         },
         {
@@ -7424,7 +7434,7 @@
         },
         {
           "name": "sentry",
-          "hash": "59c19bafeff5599d",
+          "hash": "1f796b9a17513049",
           "ext": "js"
         },
         {
@@ -7439,7 +7449,7 @@
         },
         {
           "name": "fast-connect",
-          "hash": "082f10c829bae835",
+          "hash": "795bdae6b94c8097",
           "ext": "js"
         },
         {
@@ -8903,8 +8913,8 @@
       "capability_values": [
         1767421
       ],
-      "client_build_number": 700887,
-      "scraped_at": "2026-12-23T18:30:22.356268+00:00"
+      "client_build_number": 701102,
+      "scraped_at": "2026-12-23T23:08:00.239858+00:00"
     }
   }
 }
