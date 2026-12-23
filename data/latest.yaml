@@ -1,4 +1,4 @@
-updated_at: "2026-12-23T02:30:39.790091+00:00"
+updated_at: "2026-12-23T10:17:46.619125+00:00"
 channels:
   stable:
     build_number: 700444
@@ -2378,7 +2378,7 @@ channels:
     capability_values:
       - 1767421
     client_build_number: 700444
-    scraped_at: "2026-12-23T02:30:39.790091+00:00"
+    scraped_at: "2026-12-23T10:17:46.619125+00:00"
   ptb:
     build_number: 700444
     version_hash: "05e526a7e232fc1142da04541299ecd12fd4d2b3"
@@ -4757,13 +4757,13 @@ channels:
     capability_values:
       - 1767421
     client_build_number: 700444
-    scraped_at: "2026-12-23T02:30:39.790091+00:00"
+    scraped_at: "2026-12-23T10:17:46.619125+00:00"
   canary:
-    build_number: 700637
-    version_hash: "da96a5a1bb79f65f8e351b5db5ccae6e399c5a2d"
-    build_id: "da96a5a1bb79f65f8e351b5db5ccae6e399c5a2d"
-    built_at: "1797988509455"
-    last_modified: "Wed, 23 Dec 2026 01:19:22 GMT"
+    build_number: 700782
+    version_hash: "0ce63ef41ad1d4d5bd8b8d695f1fe3d8424ce860"
+    build_id: "0ce63ef41ad1d4d5bd8b8d695f1fe3d8424ce860"
+    built_at: "1798020164655"
+    last_modified: "Wed, 23 Dec 2026 10:06:35 GMT"
     release_channel: "canary"
     api_version: 9
     gateway_endpoint: "wss://gateway.discord.gg"
@@ -4781,11 +4781,11 @@ channels:
     assets:
       -
         name: "web"
-        hash: "67fb3cdd4064d768"
+        hash: "8d66b07029fd0ea3"
         ext: "js"
       -
         name: "263884"
-        hash: "93302bf38e0dc10f"
+        hash: "febfc3edd08cca9b"
         ext: "js"
       -
         name: "41814"
@@ -5941,7 +5941,7 @@ channels:
         ext: "js"
       -
         name: "sentry"
-        hash: "e15bf580af2ac69f"
+        hash: "4b7c296afdfcd4ca"
         ext: "js"
       -
         name: "619666"
@@ -5953,11 +5953,11 @@ channels:
         ext: "js"
       -
         name: "fast-connect"
-        hash: "ac50c5ce0b016b2e"
+        hash: "1b8759bb43e2951d"
         ext: "js"
       -
         name: "40715"
-        hash: "b38a501065648eae"
+        hash: "8cee4f1fb6baaedb"
         ext: "js"
       -
         name: "99286"
@@ -5968,8 +5968,8 @@ channels:
         hash: "c4263560de18f500"
         ext: "js"
       -
-        name: "240060"
-        hash: "9d6ae099d60b8c2d"
+        name: "869462"
+        hash: "e92fca42404c4f27"
         ext: "js"
       -
         name: "704141"
@@ -7123,5 +7123,5 @@ channels:
     capabilities: 1767421
     capability_values:
       - 1767421
-    client_build_number: 700637
-    scraped_at: "2026-12-23T02:30:39.790091+00:00"
+    client_build_number: 700782
+    scraped_at: "2026-12-23T10:17:46.619125+00:00"
