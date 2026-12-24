@@ -5845,8 +5845,8 @@
       "name": null,
       "hash": null,
       "ext": null,
-      "bytes": 67458,
-      "sha256": "d4fd98227e2657e4a80972d314d96362c83ee6c3d1172d600f5cd671d801c7ae"
+      "bytes": 67486,
+      "sha256": "c133624e3a616e31c36557729dbd589ed71560d4cce65d336432b719be4287bf"
     },
     {
       "path": "fast-connect.js",
