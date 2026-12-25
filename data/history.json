@@ -1664,5 +1664,19 @@
     "release_channel": "canary",
     "built_at": "1798174070028",
     "first_seen": "2026-12-25T06:17:28.113433+00:00"
+  },
+  {
+    "channel": "canary",
+    "build_number": 701347,
+    "version_hash": "f45ffcd486d65690a4afb57e1487afecc257fab8",
+    "build_id": "f45ffcd486d65690a4afb57e1487afecc257fab8",
+    "capabilities": 1767421,
+    "capability_values": [
+      1767421
+    ],
+    "client_build_number": 701347,
+    "release_channel": "canary",
+    "built_at": "1798205115469",
+    "first_seen": "2026-12-25T13:58:00.265063+00:00"
   }
 ]
