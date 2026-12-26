@@ -1,4 +1,4 @@
-updated_at: "2026-12-26T06:05:13.552755+00:00"
+updated_at: "2026-12-26T13:19:50.911016+00:00"
 channels:
   stable:
     build_number: 700817
@@ -2386,7 +2386,7 @@ channels:
     capability_values:
       - 1767421
     client_build_number: 700817
-    scraped_at: "2026-12-26T06:05:13.552755+00:00"
+    scraped_at: "2026-12-26T13:19:50.911016+00:00"
   ptb:
     build_number: 700817
     version_hash: "99135869e21828fca888b077da0bf5f3cf790bb2"
@@ -4773,7 +4773,7 @@ channels:
     capability_values:
       - 1767421
     client_build_number: 700817
-    scraped_at: "2026-12-26T06:05:13.552755+00:00"
+    scraped_at: "2026-12-26T13:19:50.911016+00:00"
   canary:
     build_number: 701370
     version_hash: "db36c95b9ba63d3674568e7e87a50cf62d1eab01"
@@ -7140,4 +7140,4 @@ channels:
     capability_values:
       - 1767421
     client_build_number: 701370
-    scraped_at: "2026-12-26T06:05:13.552755+00:00"
+    scraped_at: "2026-12-26T13:19:50.911016+00:00"
