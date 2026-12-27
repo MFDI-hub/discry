@@ -1,6 +1,6 @@
 # latest
 
-- updated_at: 2026-12-27T16:18:44.303291+00:00
+- updated_at: 2026-12-27T20:43:51.334769+00:00
 
 ## stable
 
@@ -34,7 +34,7 @@
 | capabilities | 1767421 |
 | capability_values | [1767421] |
 | client_build_number | 700817 |
-| scraped_at | 2026-12-27T16:18:44.303291+00:00 |
+| scraped_at | 2026-12-27T20:43:51.334769+00:00 |
 
 ## ptb
 
@@ -68,7 +68,7 @@
 | capabilities | 1767421 |
 | capability_values | [1767421] |
 | client_build_number | 700817 |
-| scraped_at | 2026-12-27T16:18:44.303291+00:00 |
+| scraped_at | 2026-12-27T20:43:51.334769+00:00 |
 
 ## canary
 
@@ -102,4 +102,4 @@
 | capabilities | 1767421 |
 | capability_values | [1767421] |
 | client_build_number | 701412 |
-| scraped_at | 2026-12-27T16:18:44.303291+00:00 |
+| scraped_at | 2026-12-27T20:43:51.334769+00:00 |
