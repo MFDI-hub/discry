@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "channel": "canary",
-  "build_number": 701377,
-  "version_hash": "33850f946aa9747997e9d8227bbbdf4abc03d001",
+  "build_number": 701386,
+  "version_hash": "34875e634bd0389580b31f3cfd8414fde0c1a361",
   "mode": "complete",
   "complete": true,
   "expected_assets": 583,
@@ -5795,18 +5795,18 @@
       "name": null,
       "hash": null,
       "ext": null,
-      "bytes": 66984,
-      "sha256": "e772a8e444723c41169f289659582ac72126d0d2fe5e43b85e7249e94a2711f3"
+      "bytes": 66956,
+      "sha256": "69f0d1aaf5a59b4bf29cb9ad0c6e4036f4a36a022f163dbd3003ddb6018a656f"
     },
     {
       "path": "fast-connect.js",
       "role": "asset",
-      "original_path": "/assets/fast-connect.c791c9e0f30dbe99.js",
+      "original_path": "/assets/fast-connect.adada8997a47a443.js",
       "name": "fast-connect",
-      "hash": "c791c9e0f30dbe99",
+      "hash": "adada8997a47a443",
       "ext": "js",
       "bytes": 34301,
-      "sha256": "9d8e5b4fab9017b6e44680fe0d914eea095de38128c780a71eedf8085f543063"
+      "sha256": "3fca1cc66d70938b1bd739cc136bd3be1426d4e822e4bc115fc508a2b62670ea"
     },
     {
       "path": "libdiscore-wasm-fetch.js",
@@ -5821,12 +5821,12 @@
     {
       "path": "sentry.js",
       "role": "asset",
-      "original_path": "/assets/sentry.fe048841539ddbd5.js",
+      "original_path": "/assets/sentry.7253308fad9c192e.js",
       "name": "sentry",
-      "hash": "fe048841539ddbd5",
+      "hash": "7253308fad9c192e",
       "ext": "js",
       "bytes": 4218,
-      "sha256": "c159c7419473d7bd9cf7f26465c8b29583a3b777206fc0a090aa2c702c5a0cd4"
+      "sha256": "14b9803eba32539b0f7d96e8ac7208a7592ddfa5abc782fc65bfa3c2ca3c7a2d"
     },
     {
       "path": "vnd-emoji.js",
@@ -5841,12 +5841,12 @@
     {
       "path": "web.js",
       "role": "asset",
-      "original_path": "/assets/web.5bb0d0553503c093.js",
+      "original_path": "/assets/web.31d47d904de60d3a.js",
       "name": "web",
-      "hash": "5bb0d0553503c093",
+      "hash": "31d47d904de60d3a",
       "ext": "js",
       "bytes": 13797885,
-      "sha256": "bbe8bb8c4edef34309e5151241232d8be58696795c769788ce7716e6314db43f"
+      "sha256": "788463d71293ae4dcfcab0ac22b8a52e5d4e0ad1d1c9601e141be55aea02a16f"
     }
   ],
   "failed": []
