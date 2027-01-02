@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "channel": "canary",
-  "build_number": 702119,
-  "version_hash": "4bb37f0bd802ac1de54c11bb58b5ecb6b40e1df3",
+  "build_number": 702168,
+  "version_hash": "d41fac1828d4bb3e37dbf2239f1c22f2e32d47b0",
   "mode": "complete",
   "complete": true,
   "expected_assets": 583,
@@ -2399,26 +2399,6 @@
       "sha256": "f4a635807b7ff3dfd2d5dff5e788a142e6fe606120a993802caa5ff875807498"
     },
     {
-      "path": "490879.css",
-      "role": "asset",
-      "original_path": "/assets/490879.4e53d2a56c248a41.css",
-      "name": "490879",
-      "hash": "4e53d2a56c248a41",
-      "ext": "css",
-      "bytes": 427,
-      "sha256": "e7c4a698a4a8ed87b8d37741ed226f181ee533468454ef5789d7eae9142f3756"
-    },
-    {
-      "path": "490879.js",
-      "role": "asset",
-      "original_path": "/assets/490879.8deac8e57890fccd.js",
-      "name": "490879",
-      "hash": "8deac8e57890fccd",
-      "ext": "js",
-      "bytes": 232,
-      "sha256": "afcacff2f3c29bf0ecd51b3434b4bbe86044ed9ddc474113e38647b39f1aa41f"
-    },
-    {
       "path": "491899.css",
       "role": "asset",
       "original_path": "/assets/491899.db7bf5e846a02ae2.css",
@@ -2997,6 +2977,26 @@
       "ext": "js",
       "bytes": 187,
       "sha256": "02fd42f6c500275e88c9ace51f4c0126af8a7831b15a6395ca0eb4de4a180a46"
+    },
+    {
+      "path": "585837.css",
+      "role": "asset",
+      "original_path": "/assets/585837.1fc8572b3664a8e7.css",
+      "name": "585837",
+      "hash": "1fc8572b3664a8e7",
+      "ext": "css",
+      "bytes": 2333,
+      "sha256": "b517df9a5add5aa7f4e756377164dcd3fc11516ef7ac28020c03f2acb03636da"
+    },
+    {
+      "path": "585837.js",
+      "role": "asset",
+      "original_path": "/assets/585837.484be90e1f0c4991.js",
+      "name": "585837",
+      "hash": "484be90e1f0c4991",
+      "ext": "js",
+      "bytes": 549,
+      "sha256": "a6e7c6cfa16e2086d01c395ccfb43e1a924aff6b771c03cc6ee1490ae283d8b4"
     },
     {
       "path": "586206.css",
@@ -5795,18 +5795,18 @@
       "name": null,
       "hash": null,
       "ext": null,
-      "bytes": 66887,
-      "sha256": "388876e7b6d80a84e32651ab17a5bbbf92015490587fe068d514dad73953bbed"
+      "bytes": 66915,
+      "sha256": "cd200bcf76d83772692345702f3c1ca31f7ccad055b0380ce57d3505dcd8cca3"
     },
     {
       "path": "fast-connect.js",
       "role": "asset",
-      "original_path": "/assets/fast-connect.85680471d98450c9.js",
+      "original_path": "/assets/fast-connect.aaae55f9fef823bd.js",
       "name": "fast-connect",
-      "hash": "85680471d98450c9",
+      "hash": "aaae55f9fef823bd",
       "ext": "js",
       "bytes": 34292,
-      "sha256": "616fa1c93271e26f39cbec45247b0016da1b660316cdefd13e69de7713b2ede2"
+      "sha256": "c00bccf909494138298360eef00611ba221b207dc0a877526ff15ff777ecf924"
     },
     {
       "path": "libdiscore-wasm-fetch.js",
@@ -5821,12 +5821,12 @@
     {
       "path": "sentry.js",
       "role": "asset",
-      "original_path": "/assets/sentry.a5ec941d68cecd48.js",
+      "original_path": "/assets/sentry.ac771c9f6fd2a3e8.js",
       "name": "sentry",
-      "hash": "a5ec941d68cecd48",
+      "hash": "ac771c9f6fd2a3e8",
       "ext": "js",
       "bytes": 4218,
-      "sha256": "ef7e2a0ed7aca3c816b29a0d518a15e361e910c16ff86e9e1cf6c5d424aa6f63"
+      "sha256": "d5c6173ea041e4be7bdc8aa491bb4e9dc221762f6d90552759ef5b4959c3b4b4"
     },
     {
       "path": "vnd-emoji.js",
@@ -5841,12 +5841,12 @@
     {
       "path": "web.js",
       "role": "asset",
-      "original_path": "/assets/web.8d3ebf7025b7e16e.js",
+      "original_path": "/assets/web.1111fb7fb997e0db.js",
       "name": "web",
-      "hash": "8d3ebf7025b7e16e",
+      "hash": "1111fb7fb997e0db",
       "ext": "js",
-      "bytes": 13855673,
-      "sha256": "a34296cb636fdafe7a0d89efef44c8b3c94a7f931c3e3190a9b0aff6b58efdaf"
+      "bytes": 13855881,
+      "sha256": "b990d9bd59166e99db21b2930b21524b69b7335e8cc91e4072e9434ca1fa56a7"
     }
   ],
   "failed": []
