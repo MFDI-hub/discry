@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:47:55.735937+00:00",
+  "updated_at": "2027-01-02T06:37:07.088109+00:00",
   "channels": {
     "stable": {
       "build_number": 700817,
@@ -2979,7 +2979,7 @@
         1767421
       ],
       "client_build_number": 700817,
-      "scraped_at": "2027-01-01T23:47:55.735937+00:00"
+      "scraped_at": "2027-01-02T06:37:07.088109+00:00"
     },
     "ptb": {
       "build_number": 700817,
@@ -5959,14 +5959,14 @@
         1767421
       ],
       "client_build_number": 700817,
-      "scraped_at": "2027-01-01T23:47:55.735937+00:00"
+      "scraped_at": "2027-01-02T06:37:07.088109+00:00"
     },
     "canary": {
-      "build_number": 702119,
-      "version_hash": "4bb37f0bd802ac1de54c11bb58b5ecb6b40e1df3",
-      "build_id": "4bb37f0bd802ac1de54c11bb58b5ecb6b40e1df3",
-      "built_at": "1798844594064",
-      "last_modified": "Fri, 01 Jan 2027 23:07:19 GMT",
+      "build_number": 702168,
+      "version_hash": "d41fac1828d4bb3e37dbf2239f1c22f2e32d47b0",
+      "build_id": "d41fac1828d4bb3e37dbf2239f1c22f2e32d47b0",
+      "built_at": "1798865146552",
+      "last_modified": "Sat, 02 Jan 2027 04:49:14 GMT",
       "release_channel": "canary",
       "api_version": 9,
       "gateway_endpoint": "wss://gateway.discord.gg",
@@ -5984,7 +5984,7 @@
       "assets": [
         {
           "name": "web",
-          "hash": "8d3ebf7025b7e16e",
+          "hash": "1111fb7fb997e0db",
           "ext": "js"
         },
         {
@@ -6863,8 +6863,8 @@
           "ext": "js"
         },
         {
-          "name": "490879",
-          "hash": "8deac8e57890fccd",
+          "name": "585837",
+          "hash": "484be90e1f0c4991",
           "ext": "js"
         },
         {
@@ -7434,7 +7434,7 @@
         },
         {
           "name": "sentry",
-          "hash": "a5ec941d68cecd48",
+          "hash": "ac771c9f6fd2a3e8",
           "ext": "js"
         },
         {
@@ -7449,7 +7449,7 @@
         },
         {
           "name": "fast-connect",
-          "hash": "85680471d98450c9",
+          "hash": "aaae55f9fef823bd",
           "ext": "js"
         },
         {
@@ -8088,8 +8088,8 @@
           "ext": "css"
         },
         {
-          "name": "490879",
-          "hash": "4e53d2a56c248a41",
+          "name": "585837",
+          "hash": "1fc8572b3664a8e7",
           "ext": "css"
         },
         {
@@ -8913,8 +8913,8 @@
       "capability_values": [
         1767421
       ],
-      "client_build_number": 702119,
-      "scraped_at": "2027-01-01T23:47:55.735937+00:00"
+      "client_build_number": 702168,
+      "scraped_at": "2027-01-02T06:37:07.088109+00:00"
     }
   }
 }
